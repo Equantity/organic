@@ -1,0 +1,59 @@
+
+Working on structure 1
+Fixing common structure mistakes...
+  No mistakes were found
+Pre-treating metals...
+Done treating metals
+Assigning bond orders...
+  Using CCD: True
+CCD template assignment failed for HET "PE4 " due to:
+  Atom count mismatch between the HET and the CCD record.
+  Falling back to bond order assignment based on geometry.
+CCD template assignment failed for HET "BMA " due to:
+  Atom count mismatch between the HET and the CCD record.
+  Falling back to bond order assignment based on geometry.
+  No bond orders were changed
+Adding hydrogens...
+Idealizing hydrogen temperature factor...
+Treating metals...
+Finding het groups...
+Finding het groups (for Epik)...
+Processing 11 het groups...
+  Using Epik with pH: 7.0
+        and pH Range: 2.0
+  Max states per het: 1
+Running Epik on 10 het groups...
+  Waiting for epik...
+  Het A:ASN-B:NAG-B:NAG-B:BMA: keeping 1 of 7 states:
+    State penalty: 0.97 kcal/mol; H-Bond count: 0.
+  Het A:CL (1626): keeping all 1 state(s):
+    State penalty: -0.00 kcal/mol; H-Bond count: 0.
+  Het A:CL (1628): keeping all 1 state(s):
+    State penalty: -0.00 kcal/mol; H-Bond count: 0.
+  Het A:PE4 (1629): keeping all 1 state(s):
+    State penalty: -0.00 kcal/mol; H-Bond count: 3.
+  Het A:ASN-ARG-NAG: keeping 1 of 10 states:
+    State penalty: 1.32 kcal/mol; H-Bond count: 0.
+  Het A:ACT (1634): keeping all 1 state(s):
+    State penalty: 0.00 kcal/mol; H-Bond count: 1.
+  Het A:ACT (1635): keeping all 1 state(s):
+    State penalty: 0.00 kcal/mol; H-Bond count: 2.
+  Het A:ACT (1636): keeping all 1 state(s):
+    State penalty: 0.00 kcal/mol; H-Bond count: 0.
+  Het A:ACT (1637): keeping all 1 state(s):
+    State penalty: 0.00 kcal/mol; H-Bond count: 2.
+  Het A:ACT (1638): keeping all 1 state(s):
+    State penalty: 0.00 kcal/mol; H-Bond count: 0.
+Running ProtAssign...
+  Using PROPKA with pH: 7.0
+  RUNNING: E:\Schrodinger\utilities\protassign.exe 4aph_converted-protassign.mae 4aph_converted-protassign-out.mae -NOJOBID -nowater -propka_pH 7.0
+Optimize H-bond job completed.
+Running restrained minimization...
+  RMSD: 0.3
+  Force field: 2005
+  all atoms
+Deleting far waters...
+done deleting waters
+done with preparation
+Writing to file...
+DONE. Output file: 4aph_prepared.mae

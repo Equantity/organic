@@ -1,0 +1,14 @@
+numpy==1.26.4
+requests==2.32.3
+biopython==1.83
+rdkit-pypi==2022.9.5
+scipy==1.13.0
+python-dotenv==1.0.1
+tqdm==4.66.4
+pytest==8.2.2
+flask==2.3.3
+flask-cors==4.0.1
+matplotlib==3.9.0
+seaborn==0.13.2
+setuptools==80.9.0
+wheel==0.43.0

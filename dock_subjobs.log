@@ -1,0 +1,601 @@
+######## begin of dock-0001.log #########
+Glide version 81012 (mmshare version 44012)
+Copyright (c) Schrodinger, LLC.
+All Rights Reserved.
+
+--------------------------------------------------------------------------------
+JobId          : Xuanchu-0-688481bb
+Name           : dock-0001
+Program        : Glide
+MMshareExec    : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Host           : Xuanchu
+Dir            : C:\Users\Wenzhong\AppData\Local\Schrodinger\tmp\dock
+HostEntry      : localhost
+JobHost        : Xuanchu
+JobDir         : C:\Users\Wenzhong\AppData\Local\Schrodinger\tmp\dock-0001
+JobMMshareExec : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Commandline    : E:\Schrodinger\glide.exe -RESTART -serial dock-0001.inp -HOST localhost
+StartTime      : 2025-07-26-15:20:28
+--------------------------------------------------------------------------------
+
+ VdW radii of ligand atoms scaled by   0.800000000000000     
+ Charge cutoff for polarity   0.150000000000000     
+ After readscreen, (nx, ny, nz) = (          30 ,           30 ,           30 ).
+  Receptor setup: (nsites, nx, ny, nz, bsize)=(        1000 ,           30 , 
+          30 ,           30 ,    1.00000000000000      ).
+ Screening setup finished.
+ DOCKMAIN: getting receptor.
+  DOCKMAIN after grid: (nx, ny, nz) = (          80 ,           80 , 
+          80 ).
+
+ Metal   At. Num.  Eff. Charge  Category    x         y         z
+ 4856      30        1.00           1    15.928    -4.681   -20.175
+  
+ DOCKMAIN: Grid setup finished
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+  
+  Penalizing non-planar amide torsions 
+  
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+
+GlideScore version SP5.0 will be used
+
+  
+ Buried polar penalty      0.000
+ Coulomb vdW cutoff        0.000
+ H bond cutoff             0.000
+ Metal-ligand cutoff      10.000
+Assigning GlideScore SP5.0 parameters
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #      1(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG        1 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #      2(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG        2 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #      3(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG        3 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #      4(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG        4 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #      5(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG        5 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+GLIDE WARNING: No report data collected; cannot write PoseViewer, etc.
+
+Exiting Glide
+Date: Saturday, July 26 2025, at 15:25:04 ?D1迆㊣那℅?那㊣??
+CPU time (s): 148.2 user, 10.3 system, 273.5 real
+Total elapsed time = 273 seconds (4 minutes, 33 seconds)
+######## end of dock-0001.log #########
+######## begin of dock-0002.log #########
+Glide version 81012 (mmshare version 44012)
+Copyright (c) Schrodinger, LLC.
+All Rights Reserved.
+
+--------------------------------------------------------------------------------
+JobId          : Xuanchu-0-688481be
+Name           : dock-0002
+Program        : Glide
+MMshareExec    : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Host           : Xuanchu
+Dir            : C:\Users\Wenzhong\AppData\Local\Schrodinger\tmp\dock
+HostEntry      : localhost
+JobHost        : Xuanchu
+JobDir         : C:\Users\Wenzhong\AppData\Local\Schrodinger\tmp\dock-0002
+JobMMshareExec : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Commandline    : E:\Schrodinger\glide.exe -RESTART -serial dock-0002.inp -HOST localhost
+StartTime      : 2025-07-26-15:20:31
+--------------------------------------------------------------------------------
+
+Offsetting ligand numbers by 5
+ VdW radii of ligand atoms scaled by   0.800000000000000     
+ Charge cutoff for polarity   0.150000000000000     
+ After readscreen, (nx, ny, nz) = (          30 ,           30 ,           30 ).
+  Receptor setup: (nsites, nx, ny, nz, bsize)=(        1000 ,           30 , 
+          30 ,           30 ,    1.00000000000000      ).
+ Screening setup finished.
+ DOCKMAIN: getting receptor.
+  DOCKMAIN after grid: (nx, ny, nz) = (          80 ,           80 , 
+          80 ).
+
+ Metal   At. Num.  Eff. Charge  Category    x         y         z
+ 4856      30        1.00           1    15.928    -4.681   -20.175
+  
+ DOCKMAIN: Grid setup finished
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+  
+  Penalizing non-planar amide torsions 
+  
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+
+GlideScore version SP5.0 will be used
+
+  
+ Buried polar penalty      0.000
+ Coulomb vdW cutoff        0.000
+ H bond cutoff             0.000
+ Metal-ligand cutoff      10.000
+Assigning GlideScore SP5.0 parameters
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #      6(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG        6 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #      7(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG        7 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #      8(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG        8 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #      9(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG        9 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     10(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       10 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+GLIDE WARNING: No report data collected; cannot write PoseViewer, etc.
+
+Exiting Glide
+Date: Saturday, July 26 2025, at 15:25:15 ?D1迆㊣那℅?那㊣??
+CPU time (s): 155.0 user, 12.8 system, 281.8 real
+Total elapsed time = 282 seconds (4 minutes, 42 seconds)
+######## end of dock-0002.log #########
+######## begin of dock-0003.log #########
+Glide version 81012 (mmshare version 44012)
+Copyright (c) Schrodinger, LLC.
+All Rights Reserved.
+
+--------------------------------------------------------------------------------
+JobId          : Xuanchu-0-688481c0
+Name           : dock-0003
+Program        : Glide
+MMshareExec    : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Host           : Xuanchu
+Dir            : C:\Users\Wenzhong\AppData\Local\Schrodinger\tmp\dock
+HostEntry      : localhost
+JobHost        : Xuanchu
+JobDir         : C:\Users\Wenzhong\AppData\Local\Schrodinger\tmp\dock-0003
+JobMMshareExec : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Commandline    : E:\Schrodinger\glide.exe -RESTART -serial dock-0003.inp -HOST localhost
+StartTime      : 2025-07-26-15:20:34
+--------------------------------------------------------------------------------
+
+Offsetting ligand numbers by 10
+ VdW radii of ligand atoms scaled by   0.800000000000000     
+ Charge cutoff for polarity   0.150000000000000     
+ After readscreen, (nx, ny, nz) = (          30 ,           30 ,           30 ).
+  Receptor setup: (nsites, nx, ny, nz, bsize)=(        1000 ,           30 , 
+          30 ,           30 ,    1.00000000000000      ).
+ Screening setup finished.
+ DOCKMAIN: getting receptor.
+  DOCKMAIN after grid: (nx, ny, nz) = (          80 ,           80 , 
+          80 ).
+
+ Metal   At. Num.  Eff. Charge  Category    x         y         z
+ 4856      30        1.00           1    15.928    -4.681   -20.175
+  
+ DOCKMAIN: Grid setup finished
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+  
+  Penalizing non-planar amide torsions 
+  
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+
+GlideScore version SP5.0 will be used
+
+  
+ Buried polar penalty      0.000
+ Coulomb vdW cutoff        0.000
+ H bond cutoff             0.000
+ Metal-ligand cutoff      10.000
+Assigning GlideScore SP5.0 parameters
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     11(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       11 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     12(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       12 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     13(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       13 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     14(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       14 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     15(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       15 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+GLIDE WARNING: No report data collected; cannot write PoseViewer, etc.
+
+Exiting Glide
+Date: Saturday, July 26 2025, at 15:25:17 ?D1迆㊣那℅?那㊣??
+CPU time (s): 152.6 user, 10.3 system, 280.5 real
+Total elapsed time = 281 seconds (4 minutes, 41 seconds)
+######## end of dock-0003.log #########
+######## begin of dock-0004.log #########
+Glide version 81012 (mmshare version 44012)
+Copyright (c) Schrodinger, LLC.
+All Rights Reserved.
+
+--------------------------------------------------------------------------------
+JobId          : Xuanchu-0-688481c3
+Name           : dock-0004
+Program        : Glide
+MMshareExec    : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Host           : Xuanchu
+Dir            : C:\Users\Wenzhong\AppData\Local\Schrodinger\tmp\dock
+HostEntry      : localhost
+JobHost        : Xuanchu
+JobDir         : C:\Users\Wenzhong\AppData\Local\Schrodinger\tmp\dock-0004
+JobMMshareExec : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Commandline    : E:\Schrodinger\glide.exe -RESTART -serial dock-0004.inp -HOST localhost
+StartTime      : 2025-07-26-15:20:37
+--------------------------------------------------------------------------------
+
+Offsetting ligand numbers by 15
+ VdW radii of ligand atoms scaled by   0.800000000000000     
+ Charge cutoff for polarity   0.150000000000000     
+ After readscreen, (nx, ny, nz) = (          30 ,           30 ,           30 ).
+  Receptor setup: (nsites, nx, ny, nz, bsize)=(        1000 ,           30 , 
+          30 ,           30 ,    1.00000000000000      ).
+ Screening setup finished.
+ DOCKMAIN: getting receptor.
+  DOCKMAIN after grid: (nx, ny, nz) = (          80 ,           80 , 
+          80 ).
+
+ Metal   At. Num.  Eff. Charge  Category    x         y         z
+ 4856      30        1.00           1    15.928    -4.681   -20.175
+  
+ DOCKMAIN: Grid setup finished
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+  
+  Penalizing non-planar amide torsions 
+  
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+
+GlideScore version SP5.0 will be used
+
+  
+ Buried polar penalty      0.000
+ Coulomb vdW cutoff        0.000
+ H bond cutoff             0.000
+ Metal-ligand cutoff      10.000
+Assigning GlideScore SP5.0 parameters
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     16(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       16 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     17(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       17 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     18(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       18 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     19(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       19 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     20(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       20 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+GLIDE WARNING: No report data collected; cannot write PoseViewer, etc.
+
+Exiting Glide
+Date: Saturday, July 26 2025, at 15:25:24 ?D1迆㊣那℅?那㊣??
+CPU time (s): 157.8 user, 11.3 system, 285.4 real
+Total elapsed time = 285 seconds (4 minutes, 45 seconds)
+######## end of dock-0004.log #########
+######## begin of dock-0005.log #########
+Glide version 81012 (mmshare version 44012)
+Copyright (c) Schrodinger, LLC.
+All Rights Reserved.
+
+--------------------------------------------------------------------------------
+JobId          : Xuanchu-0-688481c7
+Name           : dock-0005
+Program        : Glide
+MMshareExec    : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Host           : Xuanchu
+Dir            : C:\Users\Wenzhong\AppData\Local\Schrodinger\tmp\dock
+HostEntry      : localhost
+JobHost        : Xuanchu
+JobDir         : C:\Users\Wenzhong\AppData\Local\Schrodinger\tmp\dock-0005
+JobMMshareExec : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Commandline    : E:\Schrodinger\glide.exe -RESTART -serial dock-0005.inp -HOST localhost
+StartTime      : 2025-07-26-15:20:40
+--------------------------------------------------------------------------------
+
+Offsetting ligand numbers by 20
+ VdW radii of ligand atoms scaled by   0.800000000000000     
+ Charge cutoff for polarity   0.150000000000000     
+ After readscreen, (nx, ny, nz) = (          30 ,           30 ,           30 ).
+  Receptor setup: (nsites, nx, ny, nz, bsize)=(        1000 ,           30 , 
+          30 ,           30 ,    1.00000000000000      ).
+ Screening setup finished.
+ DOCKMAIN: getting receptor.
+  DOCKMAIN after grid: (nx, ny, nz) = (          80 ,           80 , 
+          80 ).
+
+ Metal   At. Num.  Eff. Charge  Category    x         y         z
+ 4856      30        1.00           1    15.928    -4.681   -20.175
+  
+ DOCKMAIN: Grid setup finished
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+  
+  Penalizing non-planar amide torsions 
+  
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+
+GlideScore version SP5.0 will be used
+
+  
+ Buried polar penalty      0.000
+ Coulomb vdW cutoff        0.000
+ H bond cutoff             0.000
+ Metal-ligand cutoff      10.000
+Assigning GlideScore SP5.0 parameters
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     21(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       21 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     22(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       22 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     23(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       23 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     24(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       24 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     25(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       25 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+GLIDE WARNING: No report data collected; cannot write PoseViewer, etc.
+
+Exiting Glide
+Date: Saturday, July 26 2025, at 15:25:22 ?D1迆㊣那℅?那㊣??
+CPU time (s): 156.7 user, 10.5 system, 279.8 real
+Total elapsed time = 280 seconds (4 minutes, 40 seconds)
+######## end of dock-0005.log #########
+######## begin of dock-0006.log #########
+Glide version 81012 (mmshare version 44012)
+Copyright (c) Schrodinger, LLC.
+All Rights Reserved.
+
+--------------------------------------------------------------------------------
+JobId          : Xuanchu-0-688481ca
+Name           : dock-0006
+Program        : Glide
+MMshareExec    : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Host           : Xuanchu
+Dir            : C:\Users\Wenzhong\AppData\Local\Schrodinger\tmp\dock
+HostEntry      : localhost
+JobHost        : Xuanchu
+JobDir         : C:\Users\Wenzhong\AppData\Local\Schrodinger\tmp\dock-0006
+JobMMshareExec : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Commandline    : E:\Schrodinger\glide.exe -RESTART -serial dock-0006.inp -HOST localhost
+StartTime      : 2025-07-26-15:20:43
+--------------------------------------------------------------------------------
+
+Offsetting ligand numbers by 25
+ VdW radii of ligand atoms scaled by   0.800000000000000     
+ Charge cutoff for polarity   0.150000000000000     
+ After readscreen, (nx, ny, nz) = (          30 ,           30 ,           30 ).
+  Receptor setup: (nsites, nx, ny, nz, bsize)=(        1000 ,           30 , 
+          30 ,           30 ,    1.00000000000000      ).
+ Screening setup finished.
+ DOCKMAIN: getting receptor.
+  DOCKMAIN after grid: (nx, ny, nz) = (          80 ,           80 , 
+          80 ).
+
+ Metal   At. Num.  Eff. Charge  Category    x         y         z
+ 4856      30        1.00           1    15.928    -4.681   -20.175
+  
+ DOCKMAIN: Grid setup finished
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+  
+  Penalizing non-planar amide torsions 
+  
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+
+GlideScore version SP5.0 will be used
+
+  
+ Buried polar penalty      0.000
+ Coulomb vdW cutoff        0.000
+ H bond cutoff             0.000
+ Metal-ligand cutoff      10.000
+Assigning GlideScore SP5.0 parameters
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     26(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       26 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     27(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       27 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     28(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       28 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     29(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       29 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     30(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       30 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+GLIDE WARNING: No report data collected; cannot write PoseViewer, etc.
+
+Exiting Glide
+Date: Saturday, July 26 2025, at 15:25:24 ?D1迆㊣那℅?那㊣??
+CPU time (s): 157.3 user, 9.6 system, 277.5 real
+Total elapsed time = 278 seconds (4 minutes, 38 seconds)
+######## end of dock-0006.log #########
+######## begin of dock-0007.log #########
+Glide version 81012 (mmshare version 44012)
+Copyright (c) Schrodinger, LLC.
+All Rights Reserved.
+
+--------------------------------------------------------------------------------
+JobId          : Xuanchu-0-688481cd
+Name           : dock-0007
+Program        : Glide
+MMshareExec    : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Host           : Xuanchu
+Dir            : C:\Users\Wenzhong\AppData\Local\Schrodinger\tmp\dock
+HostEntry      : localhost
+JobHost        : Xuanchu
+JobDir         : C:\Users\Wenzhong\AppData\Local\Schrodinger\tmp\dock-0007
+JobMMshareExec : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Commandline    : E:\Schrodinger\glide.exe -RESTART -serial dock-0007.inp -HOST localhost
+StartTime      : 2025-07-26-15:20:47
+--------------------------------------------------------------------------------
+
+Offsetting ligand numbers by 30
+ VdW radii of ligand atoms scaled by   0.800000000000000     
+ Charge cutoff for polarity   0.150000000000000     
+ After readscreen, (nx, ny, nz) = (          30 ,           30 ,           30 ).
+  Receptor setup: (nsites, nx, ny, nz, bsize)=(        1000 ,           30 , 
+          30 ,           30 ,    1.00000000000000      ).
+ Screening setup finished.
+ DOCKMAIN: getting receptor.
+  DOCKMAIN after grid: (nx, ny, nz) = (          80 ,           80 , 
+          80 ).
+
+ Metal   At. Num.  Eff. Charge  Category    x         y         z
+ 4856      30        1.00           1    15.928    -4.681   -20.175
+  
+ DOCKMAIN: Grid setup finished
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+  
+  Penalizing non-planar amide torsions 
+  
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+
+GlideScore version SP5.0 will be used
+
+  
+ Buried polar penalty      0.000
+ Coulomb vdW cutoff        0.000
+ H bond cutoff             0.000
+ Metal-ligand cutoff      10.000
+Assigning GlideScore SP5.0 parameters
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     31(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       31 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ Number of rotatable bonds           24
+ Using templates for ring conformations.
+NO VALID POSES AFTER MINIMIZATION: SKIPPING.
+Ligand #     32(C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\ligand.sdf:1)
+SKIP LIG       32 (C:\Users\Wenzhong\AppData\Loca): GRID-ENERGY MIN FAILED
+GLIDE WARNING: No report data collected; cannot write PoseViewer, etc.
+
+Exiting Glide
+Date: Saturday, July 26 2025, at 15:22:50 ?D1迆㊣那℅?那㊣??
+CPU time (s): 64.5 user, 4.4 system, 120.5 real
+Total elapsed time = 121 seconds (2 minutes, 1 seconds)
+######## end of dock-0007.log #########

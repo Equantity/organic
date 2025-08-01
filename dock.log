@@ -1,0 +1,76 @@
+
+====================================
+            Glide Script            
+====================================
+
+--------------------------------------------------------------------------------
+JobId          : Xuanchu-0-688481b7
+Name           : dock
+Program        : Glide
+MMshareExec    : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Host           : Xuanchu
+Dir            : E:\huashi(1)\huashi
+HostEntry      : localhost
+JobHost        : Xuanchu
+JobDir         : C:\Users\Wenzhong\AppData\Local\Schrodinger\tmp\dock
+JobMMshareExec : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Commandline    : E:\Schrodinger\glide.exe -OVERWRITE -adjust -HOST localhost:16 C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\docking_output\dock.in
+StartTime      : 2025-07-26-15:20:24
+--------------------------------------------------------------------------------
+
+Running locally: False
+Max retries: 2
+Input file: C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\docking_output\dock.in
+
+Setting up docking job
+Separating ligands...
+Number of structures that are to be docked: 32
+Setting up Glide docking jobs...
+
+Running subjobs on hosts:
+  localhost (Max: 16)
+Number of jobs:       7
+Max retries per job:  2
+Max allowed failures: unlimited
+Run with -LOCAL:      False
+Verbosity:            normal
+
+Starting JobDJ...
+
+Keep one job on driver host: False
+JobDJ columns:
+  C: Number of completed subjobs
+  A: Number of active subjobs (e.g., submitted, running)
+  W: Number of waiting/pending subjobs
+
+C A W | Activity  JobId  JobName  JobHost
+- - - | --------- -----------------------
+0 1 6 | launched  Xuanchu-0-688481bb dock-0001 localhost [Xuanchu]
+0 2 5 | launched  Xuanchu-0-688481be dock-0002 localhost [Xuanchu]
+0 3 4 | launched  Xuanchu-0-688481c0 dock-0003 localhost [Xuanchu]
+0 4 3 | launched  Xuanchu-0-688481c3 dock-0004 localhost [Xuanchu]
+0 5 2 | launched  Xuanchu-0-688481c7 dock-0005 localhost [Xuanchu]
+0 6 1 | launched  Xuanchu-0-688481ca dock-0006 localhost [Xuanchu]
+0 7 0 | launched  Xuanchu-0-688481cd dock-0007 localhost [Xuanchu]
+1 6 0 | finished  Xuanchu-0-688481cd dock-0007 localhost [Xuanchu]
+2 5 0 | finished  Xuanchu-0-688481bb dock-0001 localhost [Xuanchu]
+3 4 0 | finished  Xuanchu-0-688481be dock-0002 localhost [Xuanchu]
+4 3 0 | finished  Xuanchu-0-688481c0 dock-0003 localhost [Xuanchu]
+5 2 0 | finished  Xuanchu-0-688481c7 dock-0005 localhost [Xuanchu]
+6 1 0 | finished  Xuanchu-0-688481c3 dock-0004 localhost [Xuanchu]
+7 0 0 | finished  Xuanchu-0-688481ca dock-0006 localhost [Xuanchu]
+
+All jobs have completed.
+
+7 of 7 job(s) succeeded; 0 job(s) failed.
+
+All jobs succeeded: 32 ligands done.
+Docking job produced no poses; not writing dock_pv.maegz
+Combining log files to dock_subjobs.log
+Archiving subjob input and log files in dock_subjobs.tar.gz
+Cleaning up...
+
+All Glide docking subjobs: Total CPU time = 1061 seconds (17 min 41 s)
+
+Finished at: Sat Jul 26 15:25:27 2025
+Total elapsed time for Glide script = 301 seconds (5 min 1 s)

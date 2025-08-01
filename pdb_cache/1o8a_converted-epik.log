@@ -1,0 +1,774 @@
+COMMAND:
+ E:\Schrodinger\epik-v4.6\bin\Windows-x64\epik_app -imae 1o8a_converted-epik.mae -omae 1o8a_converted-epik-out.mae -ms 10 -ph 7.0 -pht 2.0 -cg 0.3 0.3 -metal_binding
+SCHRODINGER: E:\Schrodinger
+
+Running Epik version     4.6012
+Epik. Copyright Schrodinger, LLC. All rights reserved.
+
+Input file name:                        1o8a_converted-epik.mae
+Output file name:                       1o8a_converted-epik-out.mae
+Maximum number of states set to: 10
+Structure adjustment calculation requested.
+  Target pH set to 7.000
+pHt tolerance set to 2.000000e+000
+Both connectivity and geometry used in determining redundant structures.
+  Structures are distinct if: 
+    any position differs by more than 3.000000e-001
+    the rms difference in positions is larger than 3.000000e-001
+Metal binding mode turned on.
+
+Adjusting structures for pH 7.000000e+000 and minimum probability 1.000000e-002
+Solvent model name:                     water
+Jobcontrol is not being used for this specific Epik calculation.
+---------------------------
+Processing Input Structure #1
+        Title: 
+                                              Calculated pKas
+                                                 Conjugate
+                                          Atom   Acid/Base  pKa
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 1
+                                            30   Conj_Acid 14.22
+                                            28   Conj_Acid 12.24
+                                            29   Conj_Acid 12.59
+                                            27   Conj_Acid 13.70
+                                            34   Conj_Acid  7.26
+                                            35   Conj_Acid  7.26
+                                            12   Conj_Base -2.12
+                                            13   Conj_Base -1.85
+                                            15   Conj_Base -0.52
+                                            16   Conj_Base -0.97
+ pKa penalty:                                 0.26 kcal/mol
+     Charging penalty:                        0.26 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included):  0.97 kcal/mol
+ Total Charge: 1
+ Metal Penalty:                               0.97 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 2
+                                            30   Conj_Acid 14.22
+                                            28   Conj_Acid 12.24
+                                            29   Conj_Acid 12.59
+                                            27   Conj_Acid 13.70
+                                            34   Conj_Acid  7.26
+                                            35   Conj_Acid  7.26
+                                            12   Conj_Base -2.12
+                                            13   Conj_Base -1.85
+                                            15   Conj_Base -0.52
+                                            16   Conj_Base -0.97
+ pKa penalty:                                 0.26 kcal/mol
+     Charging penalty:                        0.26 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included):  0.97 kcal/mol
+ Total Charge: 1
+ Metal Penalty:                               0.97 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 3
+                                            31   Conj_Acid 14.22
+                                            29   Conj_Acid 12.24
+                                            30   Conj_Acid 12.59
+                                            28   Conj_Acid 13.70
+                                            17   Conj_Acid  7.26
+                                            35   Conj_Acid  7.26
+                                            12   Conj_Base -2.12
+                                            13   Conj_Base -1.85
+                                            15   Conj_Base -0.52
+                                            16   Conj_Base -0.97
+ pKa penalty:                                 0.26 kcal/mol
+     Charging penalty:                        0.26 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included):  0.97 kcal/mol
+ Total Charge: 1
+ Metal Penalty:                               0.97 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 4
+                                            31   Conj_Acid 14.64
+                                            29   Conj_Acid 14.08
+                                            30   Conj_Acid 13.81
+                                            28   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 5
+                                            30   Conj_Acid 14.64
+                                            28   Conj_Acid 14.08
+                                            29   Conj_Acid 13.81
+                                            27   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 6
+                                            30   Conj_Acid 14.64
+                                            28   Conj_Acid 14.08
+                                            29   Conj_Acid 13.81
+                                            27   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 7
+                                            30   Conj_Acid 14.64
+                                            28   Conj_Acid 14.08
+                                            29   Conj_Acid 13.81
+                                            27   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+---------------------------
+Processing Input Structure #2
+        Title: 
+                                              Calculated pKas
+                                                 Conjugate
+                                          Atom   Acid/Base  pKa
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 1
+                                            30   Conj_Acid 14.22
+                                            28   Conj_Acid 12.24
+                                            29   Conj_Acid 12.59
+                                            27   Conj_Acid 13.70
+                                            34   Conj_Acid  7.26
+                                            35   Conj_Acid  7.26
+                                            12   Conj_Base -2.12
+                                            13   Conj_Base -1.85
+                                            15   Conj_Base -0.52
+                                            16   Conj_Base -0.97
+ pKa penalty:                                 0.26 kcal/mol
+     Charging penalty:                        0.26 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included):  0.97 kcal/mol
+ Total Charge: 1
+ Metal Penalty:                               0.97 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 2
+                                            30   Conj_Acid 14.22
+                                            28   Conj_Acid 12.24
+                                            29   Conj_Acid 12.59
+                                            27   Conj_Acid 13.70
+                                            34   Conj_Acid  7.26
+                                            35   Conj_Acid  7.26
+                                            12   Conj_Base -2.12
+                                            13   Conj_Base -1.85
+                                            15   Conj_Base -0.52
+                                            16   Conj_Base -0.97
+ pKa penalty:                                 0.26 kcal/mol
+     Charging penalty:                        0.26 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included):  0.97 kcal/mol
+ Total Charge: 1
+ Metal Penalty:                               0.97 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 3
+                                            31   Conj_Acid 14.22
+                                            29   Conj_Acid 12.24
+                                            30   Conj_Acid 12.59
+                                            28   Conj_Acid 13.70
+                                            17   Conj_Acid  7.26
+                                            35   Conj_Acid  7.26
+                                            12   Conj_Base -2.12
+                                            13   Conj_Base -1.85
+                                            15   Conj_Base -0.52
+                                            16   Conj_Base -0.97
+ pKa penalty:                                 0.26 kcal/mol
+     Charging penalty:                        0.26 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included):  0.97 kcal/mol
+ Total Charge: 1
+ Metal Penalty:                               0.97 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 4
+                                            31   Conj_Acid 14.64
+                                            29   Conj_Acid 14.08
+                                            30   Conj_Acid 13.81
+                                            28   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 5
+                                            30   Conj_Acid 14.64
+                                            28   Conj_Acid 14.08
+                                            29   Conj_Acid 13.81
+                                            27   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 6
+                                            30   Conj_Acid 14.64
+                                            28   Conj_Acid 14.08
+                                            29   Conj_Acid 13.81
+                                            27   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 7
+                                            30   Conj_Acid 14.64
+                                            28   Conj_Acid 14.08
+                                            29   Conj_Acid 13.81
+                                            27   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+---------------------------
+Processing Input Structure #3
+        Title: 
+                                              Calculated pKas
+                                                 Conjugate
+                                          Atom   Acid/Base  pKa
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 1
+                                            30   Conj_Acid 14.22
+                                            28   Conj_Acid 12.24
+                                            29   Conj_Acid 12.59
+                                            27   Conj_Acid 13.70
+                                            34   Conj_Acid  7.26
+                                            35   Conj_Acid  7.26
+                                            12   Conj_Base -2.12
+                                            13   Conj_Base -1.85
+                                            15   Conj_Base -0.52
+                                            16   Conj_Base -0.97
+ pKa penalty:                                 0.26 kcal/mol
+     Charging penalty:                        0.26 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included):  0.97 kcal/mol
+ Total Charge: 1
+ Metal Penalty:                               0.97 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 2
+                                            30   Conj_Acid 14.22
+                                            28   Conj_Acid 12.24
+                                            29   Conj_Acid 12.59
+                                            27   Conj_Acid 13.70
+                                            34   Conj_Acid  7.26
+                                            35   Conj_Acid  7.26
+                                            12   Conj_Base -2.12
+                                            13   Conj_Base -1.85
+                                            15   Conj_Base -0.52
+                                            16   Conj_Base -0.97
+ pKa penalty:                                 0.26 kcal/mol
+     Charging penalty:                        0.26 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included):  0.97 kcal/mol
+ Total Charge: 1
+ Metal Penalty:                               0.97 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 3
+                                            31   Conj_Acid 14.22
+                                            29   Conj_Acid 12.24
+                                            30   Conj_Acid 12.59
+                                            28   Conj_Acid 13.70
+                                            17   Conj_Acid  7.26
+                                            35   Conj_Acid  7.26
+                                            12   Conj_Base -2.12
+                                            13   Conj_Base -1.85
+                                            15   Conj_Base -0.52
+                                            16   Conj_Base -0.97
+ pKa penalty:                                 0.26 kcal/mol
+     Charging penalty:                        0.26 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included):  0.97 kcal/mol
+ Total Charge: 1
+ Metal Penalty:                               0.97 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 4
+                                            31   Conj_Acid 14.64
+                                            29   Conj_Acid 14.08
+                                            30   Conj_Acid 13.81
+                                            28   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 5
+                                            30   Conj_Acid 14.64
+                                            28   Conj_Acid 14.08
+                                            29   Conj_Acid 13.81
+                                            27   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 6
+                                            30   Conj_Acid 14.64
+                                            28   Conj_Acid 14.08
+                                            29   Conj_Acid 13.81
+                                            27   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 7
+                                            30   Conj_Acid 14.64
+                                            28   Conj_Acid 14.08
+                                            29   Conj_Acid 13.81
+                                            27   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+---------------------------
+Processing Input Structure #4
+        Title: 
+                                              Calculated pKas
+                                                 Conjugate
+                                          Atom   Acid/Base  pKa
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 1
+                                            30   Conj_Acid 14.22
+                                            28   Conj_Acid 12.24
+                                            29   Conj_Acid 12.59
+                                            27   Conj_Acid 13.70
+                                            34   Conj_Acid  7.26
+                                            35   Conj_Acid  7.26
+                                            12   Conj_Base -2.12
+                                            13   Conj_Base -1.85
+                                            15   Conj_Base -0.52
+                                            16   Conj_Base -0.97
+ pKa penalty:                                 0.26 kcal/mol
+     Charging penalty:                        0.26 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included):  0.97 kcal/mol
+ Total Charge: 1
+ Metal Penalty:                               0.97 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 2
+                                            30   Conj_Acid 14.22
+                                            28   Conj_Acid 12.24
+                                            29   Conj_Acid 12.59
+                                            27   Conj_Acid 13.70
+                                            34   Conj_Acid  7.26
+                                            35   Conj_Acid  7.26
+                                            12   Conj_Base -2.12
+                                            13   Conj_Base -1.85
+                                            15   Conj_Base -0.52
+                                            16   Conj_Base -0.97
+ pKa penalty:                                 0.26 kcal/mol
+     Charging penalty:                        0.26 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included):  0.97 kcal/mol
+ Total Charge: 1
+ Metal Penalty:                               0.97 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 3
+                                            31   Conj_Acid 14.22
+                                            29   Conj_Acid 12.24
+                                            30   Conj_Acid 12.59
+                                            28   Conj_Acid 13.70
+                                            17   Conj_Acid  7.26
+                                            35   Conj_Acid  7.26
+                                            12   Conj_Base -2.12
+                                            13   Conj_Base -1.85
+                                            15   Conj_Base -0.52
+                                            16   Conj_Base -0.97
+ pKa penalty:                                 0.26 kcal/mol
+     Charging penalty:                        0.26 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included):  0.97 kcal/mol
+ Total Charge: 1
+ Metal Penalty:                               0.97 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 4
+                                            31   Conj_Acid 14.64
+                                            29   Conj_Acid 14.08
+                                            30   Conj_Acid 13.81
+                                            28   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 5
+                                            30   Conj_Acid 14.64
+                                            28   Conj_Acid 14.08
+                                            29   Conj_Acid 13.81
+                                            27   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 6
+                                            30   Conj_Acid 14.64
+                                            28   Conj_Acid 14.08
+                                            29   Conj_Acid 13.81
+                                            27   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 7
+                                            30   Conj_Acid 14.64
+                                            28   Conj_Acid 14.08
+                                            29   Conj_Acid 13.81
+                                            27   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+---------------------------
+Processing Input Structure #5
+        Title: 
+                                              Calculated pKas
+                                                 Conjugate
+                                          Atom   Acid/Base  pKa
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 1
+                                            30   Conj_Acid 14.22
+                                            28   Conj_Acid 12.24
+                                            29   Conj_Acid 12.59
+                                            27   Conj_Acid 13.70
+                                            34   Conj_Acid  7.26
+                                            35   Conj_Acid  7.26
+                                            12   Conj_Base -2.12
+                                            13   Conj_Base -1.85
+                                            15   Conj_Base -0.52
+                                            16   Conj_Base -0.97
+ pKa penalty:                                 0.26 kcal/mol
+     Charging penalty:                        0.26 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included):  0.97 kcal/mol
+ Total Charge: 1
+ Metal Penalty:                               0.97 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 2
+                                            30   Conj_Acid 14.22
+                                            28   Conj_Acid 12.24
+                                            29   Conj_Acid 12.59
+                                            27   Conj_Acid 13.70
+                                            34   Conj_Acid  7.26
+                                            35   Conj_Acid  7.26
+                                            12   Conj_Base -2.12
+                                            13   Conj_Base -1.85
+                                            15   Conj_Base -0.52
+                                            16   Conj_Base -0.97
+ pKa penalty:                                 0.26 kcal/mol
+     Charging penalty:                        0.26 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included):  0.97 kcal/mol
+ Total Charge: 1
+ Metal Penalty:                               0.97 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 3
+                                            31   Conj_Acid 14.22
+                                            29   Conj_Acid 12.24
+                                            30   Conj_Acid 12.59
+                                            28   Conj_Acid 13.70
+                                            17   Conj_Acid  7.26
+                                            35   Conj_Acid  7.26
+                                            12   Conj_Base -2.12
+                                            13   Conj_Base -1.85
+                                            15   Conj_Base -0.52
+                                            16   Conj_Base -0.97
+ pKa penalty:                                 0.26 kcal/mol
+     Charging penalty:                        0.26 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included):  0.97 kcal/mol
+ Total Charge: 1
+ Metal Penalty:                               0.97 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 4
+                                            31   Conj_Acid 14.64
+                                            29   Conj_Acid 14.08
+                                            30   Conj_Acid 13.81
+                                            28   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 5
+                                            30   Conj_Acid 14.64
+                                            28   Conj_Acid 14.08
+                                            29   Conj_Acid 13.81
+                                            27   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 6
+                                            30   Conj_Acid 14.64
+                                            28   Conj_Acid 14.08
+                                            29   Conj_Acid 13.81
+                                            27   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 7
+                                            30   Conj_Acid 14.64
+                                            28   Conj_Acid 14.08
+                                            29   Conj_Acid 13.81
+                                            27   Conj_Acid 14.65
+                                             2   Conj_Base  7.26
+                                            12   Conj_Base -0.71
+                                            13   Conj_Base -0.92
+                                            15   Conj_Base -0.09
+                                            16   Conj_Base  0.59
+ pKa penalty:                                 0.61 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.61 kcal/mol
+ Overall Penalty (tautomerization included):  1.34 kcal/mol
+ Total Charge: 0
+ Metal Penalty:                               1.34 kcal/mol
+ Chemistry Notes:   This compound contains an acetal/aminal-like group ( X-CH(R)-Y where X, Y are N, S, or O) that may be acid/base labile, releasing an aldehyde.
+---------------------------
+Processing Input Structure #6
+        Title: 
+Metal Binding:    Using non-metal probability:          9.951878e-001
+                                              Calculated pKas
+                                                 Conjugate
+                                          Atom   Acid/Base  pKa
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 1
+                                             3   Conj_Base  4.83
+ pKa penalty:                                 0.00 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included):  0.00 kcal/mol
+ Total Charge: -1
+ Metal Penalty:                              -0.00 kcal/mol
+---------------------------
+Processing Input Structure #7
+        Title: 
+                                              Calculated pKas
+                                                 Conjugate
+                                          Atom   Acid/Base  pKa
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 1
+                                             4   Conj_Base  4.03
+                                             6   Conj_Base  4.82
+                                             1   Conj_Base  0.58
+                                             7   Conj_Base  5.75
+ pKa penalty:                                 0.00 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included):  0.01 kcal/mol
+ Total Charge: -2
+ Metal Penalty:                               0.01 kcal/mol
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 2
+                                            10   Conj_Acid 14.38
+                                             4   Conj_Base  3.43
+                                            15   Conj_Acid  4.82
+                                             6   Conj_Base  2.58
+ pKa penalty:                                 2.98 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  2.98 kcal/mol
+ Overall Penalty (tautomerization included):  2.51 kcal/mol
+ Total Charge: -1
+ Metal Penalty:                               2.51 kcal/mol
+---------------------------
+Processing Input Structure #8
+        Title: 
+Metal Binding:    Using non-metal probability:          1.000000e+000
+                                              Calculated pKas
+                                                 Conjugate
+                                          Atom   Acid/Base  pKa
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 1
+ pKa penalty:                                 0.00 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included): -0.00 kcal/mol
+ Total Charge: -1
+ Metal Penalty:                              -0.00 kcal/mol
+---------------------------
+Processing Input Structure #9
+        Title: 
+Metal Binding:    Using non-metal probability:          1.000000e+000
+                                              Calculated pKas
+                                                 Conjugate
+                                          Atom   Acid/Base  pKa
+. . . . . . . . . . . . . . . . . . . . . . .
+Variation: 1
+ pKa penalty:                                 0.00 kcal/mol
+     Charging penalty:                        0.00 kcal/mol
+     Neutralization penalty:                  0.00 kcal/mol
+ Overall Penalty (tautomerization included): -0.00 kcal/mol
+ Total Charge: -1
+ Metal Penalty:                              -0.00 kcal/mol
+---------------------------

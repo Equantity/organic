@@ -1,0 +1,255 @@
+ Entering IMPACT execution environment 
+ Date: Friday, July 25 2025, at 15:52:38 ?D1迆㊣那℅?那㊣??
+ ---------------------------------------------------------------------------
+ Impact version 81012
+ mmshare version        44012
+ Copyright (c) Schrodinger, LLC.
+ All Rights Reserved.
+
+ For hardware platform Windows-x64
+ Compiled on: Mon, Nov 12, 2018 6:51:43 PM
+ Windows Host: Xuanchu
+ Job Name: 4aph_converted-impref_ref1
+ SCHRODINGER  directory: E:\Schrodinger
+ IMPACT_EXEC  directory: E:\Schrodinger\impact-v8.1\bin\Windows-x64
+ MMSHARE_EXEC directory: E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+
+ This software contains material that is a copyrighted
+ work of, and that is licensed from, Rutgers,
+ the State University of New Jersey.
+
+ This software is provided under license and may be 
+ used, copied, transmitted, and stored only in accordance
+ with the terms and conditions of that license.
+ ---------------------------------------------------------------------------
+
+ Job title:        "4aph_converted-impref minimization, level 1"
+ Main output file: 4aph_converted-impref_ref1.out
+
+ Clock-based global random seed:     1753429958
+
+                             - Input command file -
+ ---------------------------------------------------------------------------
+write file "4aph_converted-impref_ref1.out" -
+  title "4aph_converted-impref minimization, level 1" *
+
+
+SET FFIELD OPLS_2005
+
+CREATE
+build primary name complex type auto read maestro file -
+     "4aph_converted-impref_ref0.mae"
+  build types name complex
+QUIT
+
+SETMODEL
+  setpotential
+    mmechanics
+    weight constraints buffer 3
+  quit
+  read parm file "paramstd.dat" noprint
+  energy parm dielectric 4 dist -
+   listupdate 10 -
+   cutoff 10 residue
+  zonecons genbuffer name complex allheavy
+QUIT
+
+MINIMIZE
+  input cntl mxcyc 100 rmscut 5.00000e-02 deltae 1.00000e-05
+  conjugate dx0 5.00000e-02 dxm 1.00000e+00
+  run
+  write maestro file "4aph_converted-impref_ref1.mae"
+QUIT
+
+END
+ ---------------------------------------------------------------------------
+
+                             - End of input file -
+
+
+ ---------------------------------
+ Beginning IMPACT task: CREA
+ Beginning CREATE subtask BUIL                                                  
+ Beginning CREATE subtask BUIL                                                  
+%IMPACT-I(foldmain): calling OPLS_2005 atomtyping ...
+%IMPACT-I(foldmain): finished parameter assignment
+ Beginning CREATE subtask QUIT                                                  
+
+ ---------------------------------
+ Beginning IMPACT task: SETM
+ Beginning SETMODEL subtask SETP                                                
+ Beginning SETMODEL subtask READ                                                
+ Beginning SETMODEL subtask ENER                                                
+ Beginning SETMODEL subtask ZONE                                                
+ ZONE CONSTRAINTS: GENERAL BUFFER OPTION
+  BUFFER ALL HEAVY ATOMS OF SPECIE:COMPLEX             
+ 
+                     SUMMARY OF ZONE CONSTRAINTS BY REGION
+ 
+ 
+                               free       buffer        fixed
+ Number of atoms               5320         5192            0
+ Charge in region         843.79800   -853.79800      0.00000
+ ------------------------------------------------
+ 
+ Species COMPLEX             
+ Number of bonds free to move    10372
+ Number of angles free to move   17970
+ Number of torsions free to move  28073
+ Beginning SETMODEL subtask QUIT                                                
+ 
+ 
+   Term                    Weight              Function form       
+
+ Intramolecular terms for species name COMPLEX             
+   bond                     1.00000            Harmonic                      
+   angle                    1.00000            Harmonic                      
+   torsion                  1.00000            Fourier                       
+   el14                     1.00000            1,4 electrostatics            
+   lj14                     1.00000            1,4 vdW - 6-12 pot            
+   el internal              1.00000            internal electrostatics       
+   lj internal              1.00000            internal vdW - 6-12 pot       
+   buffer constraint        3.00000            Harmonic                           0.000
+ 
+  Intermolecular terms for all species 
+   vdw                      1.00000            6-12 potential                
+   electrostatic            1.00000            Distance dependent dielectric 
+
+ ---------------------------------
+ Beginning IMPACT task: MINI
+ Beginning MINIMIZE subtask INPU                                                
+ Beginning MINIMIZE subtask CONJ                                                
+ Beginning MINIMIZE subtask RUN                                                 
+
+ Energy parameters
+ Residue cutoff used 
+
+
+ The non-bonded list cutoff          =   10.00000
+ The H-bond cutoff                   =    3.50000
+
+ The dielectric constant is distance dependent
+ The dielectric constant =    4.00000
+ Non-bonded list generated every         10 steps
+
+
+ Total number of atoms  = 10512
+
+
+ MINIMIZATION PARAMETERS
+
+ MAXIMUM NO. OF CYCLES =    100
+ ENERGY CRITERION =    0.10000E-04
+ RMS FORCE CRITERION =    0.50000E-01
+ CONJUGATE GRADIENT ONLY.
+   INITIAL STEPSIZE =    0.05000
+   LARGEST STEP SIZE =    1.00000
+   MAXIMUM NUMBER OF LINE SEARCH STEPS =     5
+ 
+ Neighbor List Cutoff Settings
+ ==================================
+ Cutoff radius:   10.0000000000000     
+ Update frequency: every           10  steps
+ Species   1 : Neighbors are calculated on a per residue basis
+ Species   1 : Cutoff by inter-atomic distances
+ 
+
+
+ Step number:          0         Non-bonded count:  3777099
+ E-pot        RMS grad     Max grad    
+ -3.02869E+03  1.06238E+00  5.80977E+01
+ Bond         Angle        Dihedral     LJ-14        EL-14        LJ - 6-12    Electrost    HB - 1012    Buffer const
+  2.13143E+02  1.01975E+03  1.95321E+03  3.04769E+03  1.02197E+03 -6.05556E+03 -4.22889E+03  0.00000E+00  0.00000E+00
+
+
+ Step number:         10         Non-bonded count:  3777099
+ -3.26779E+03  1.09422E+00  3.69881E+01
+  2.60480E+02  1.09901E+03  1.93606E+03  2.86368E+03  1.01230E+03 -6.30934E+03 -4.16527E+03  0.00000E+00  3.53070E+01
+
+
+ Step number:         20         Non-bonded count:  3776662
+ -3.37407E+03  7.64535E-01  1.66651E+01
+  2.58362E+02  1.08354E+03  1.91270E+03  2.83629E+03  1.00766E+03 -6.42082E+03 -4.13621E+03  0.00000E+00  8.43909E+01
+
+
+ Step number:         30         Non-bonded count:  3774843
+ -3.42142E+03  4.76231E-01  1.42030E+01
+  2.53402E+02  1.05880E+03  1.88765E+03  2.84938E+03  1.01305E+03 -6.46553E+03 -4.13948E+03  0.00000E+00  1.21322E+02
+
+
+ Step number:         40         Non-bonded count:  3775000
+ -3.44711E+03  3.61749E-01  6.89816E+00
+  2.50530E+02  1.05255E+03  1.86790E+03  2.85261E+03  1.01321E+03 -6.48534E+03 -4.14426E+03  0.00000E+00  1.45699E+02
+
+
+ Step number:         50         Non-bonded count:  3772853
+ -3.46214E+03  3.02926E-01  9.64777E+00
+  2.48507E+02  1.04785E+03  1.86107E+03  2.85014E+03  1.01272E+03 -6.49396E+03 -4.15123E+03  0.00000E+00  1.62758E+02
+ ENERGY CRITERIA SATISFIED: DELTA E = .3728203E-05
+
+
+ Step number:         60         Non-bonded count:  3772386
+ -3.47012E+03  2.48100E-01  5.71041E+00
+  2.49036E+02  1.05102E+03  1.85999E+03  2.84436E+03  1.01181E+03 -6.50254E+03 -4.15655E+03  0.00000E+00  1.72765E+02
+
+
+ Step number:         70         Non-bonded count:  3771560
+ -3.47640E+03  1.98513E-01  5.34536E+00
+  2.49490E+02  1.04887E+03  1.85600E+03  2.84453E+03  1.01169E+03 -6.50289E+03 -4.16331E+03  0.00000E+00  1.79225E+02
+ ENERGY CRITERIA SATISFIED: DELTA E = .1029513E-05
+
+
+ Step number:         80         Non-bonded count:  3771215
+ -3.48146E+03  1.85120E-01  4.10988E+00
+  2.48364E+02  1.05049E+03  1.85278E+03  2.84517E+03  1.01180E+03 -6.50449E+03 -4.17056E+03  0.00000E+00  1.84973E+02
+
+
+ Step number:         90         Non-bonded count:  3773307
+ -3.48648E+03  1.82998E-01  3.71348E+00
+  2.49807E+02  1.04880E+03  1.85175E+03  2.84364E+03  1.01213E+03 -6.50521E+03 -4.17670E+03  0.00000E+00  1.89310E+02
+  MAXIMUM NUMBER OF CYCLES EXCEEDED
+
+
+ Step number:        100         Non-bonded count:  3773928
+ -3.49118E+03  1.73833E-01  3.58435E+00
+  2.47952E+02  1.04627E+03  1.85077E+03  2.84633E+03  1.01190E+03 -6.50557E+03 -4.18164E+03  0.00000E+00  1.92802E+02
+  TOTAL NUMBER OF ENERGY EVALUATIONS          263
+
+
+ Step number:        100         Non-bonded count:  3774225
+ E-pot        RMS grad     Max grad    
+ -3.49183E+03  1.73841E-01  3.58435E+00
+ Bond         Angle        Dihedral     LJ-14        EL-14        LJ - 6-12    Electrost    HB - 1012    Buffer const
+  2.47952E+02  1.04627E+03  1.85077E+03  2.84633E+03  1.01190E+03 -6.50558E+03 -4.18227E+03  0.00000E+00  1.92802E+02
+ Beginning MINIMIZE subtask WRIT                                                
+      Current coordinates written to file: 4aph_converted-impref_ref1.mae
+ Beginning MINIMIZE subtask QUIT                                                
+
+ ---------------------------------
+ Beginning IMPACT task: END 
+
+
+Final Energy Reports:
+------------------------------------
+ Total Energy of the system...... -3.49183E+03 kcal/mol
+ Total Potential Energy.......... -3.49183E+03 kcal/mol
+ Total Kinetic Energy............  0.00000E+00 kcal/mol
+ Temperature of the system.......        0.000 K
+ Bond Stretch Energy.............  2.47952E+02 kcal/mol
+ Angle Bending Energy............  1.04627E+03 kcal/mol
+ Torsion Angle Energy............  1.85077E+03 kcal/mol
+ Restraining Energy for Torsions.  0.00000E+00 kcal/mol
+ 1,4 Lennard Jones Energy........  2.84633E+03 kcal/mol
+ 1,4 Electrostatic Energy........  1.01190E+03 kcal/mol
+ Lennard Jones Energy............ -6.50558E+03 kcal/mol
+ Electrostatic Energy............ -4.18227E+03 kcal/mol
+ H-bond Energy...................  0.00000E+00 kcal/mol
+ 
+%IMPACT-I (memstat): Temporary storage statistics
+                     real*8:        720000
+                     integer*4:    2728296
+                     char*4:         13184
+%IMPACT-I (memstat): Total dynamics storage was     16.73 MB
+ Exiting IMPACT execution environment 
+ Date: Friday, July 25 2025, at 15:53:00 ?D1迆㊣那℅?那㊣??
+%IMPACT-I (timit): Total CPU time =      19.69 seconds (   0.3 minutes)

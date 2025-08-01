@@ -1,0 +1,206 @@
+ Entering IMPACT execution environment 
+ Date: Saturday, July 26 2025, at 14:54:20 ?D1¨²¡À¨º¡Á?¨º¡À??
+ ---------------------------------------------------------------------------
+ Impact version 81012
+ mmshare version        44012
+ Copyright (c) Schrodinger, LLC.
+ All Rights Reserved.
+
+ For hardware platform Windows-x64
+ Compiled on: Mon, Nov 12, 2018 6:51:43 PM
+ Windows Host: Xuanchu
+ Job Name: 4aph_converted-impref_ref0
+ SCHRODINGER  directory: E:\Schrodinger
+ IMPACT_EXEC  directory: E:\Schrodinger\impact-v8.1\bin\Windows-x64
+ MMSHARE_EXEC directory: E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+
+ This software contains material that is a copyrighted
+ work of, and that is licensed from, Rutgers,
+ the State University of New Jersey.
+
+ This software is provided under license and may be 
+ used, copied, transmitted, and stored only in accordance
+ with the terms and conditions of that license.
+ ---------------------------------------------------------------------------
+
+ Job title:        "4aph_converted-impref minimization, level 0"
+ Main output file: 4aph_converted-impref_ref0.out
+
+ Clock-based global random seed:     1753512860
+
+                             - Input command file -
+ ---------------------------------------------------------------------------
+write file "4aph_converted-impref_ref0.out" -
+  title "4aph_converted-impref minimization, level 0" *
+
+
+SET FFIELD OPLS_2005
+
+CREATE
+build primary name complex type auto read maestro file -
+     "4aph_converted-impref.mae"
+  build types name complex
+QUIT
+
+SETMODEL
+  setpotential
+    mmechanics  notors all
+    weight constraints buffer 10
+  quit
+  read parm file "paramstd.dat" noprint
+  energy parm dielectric 4 dist -
+   listupdate 10 -
+   cutoff 10 residue
+  zonecons genbuffer name complex allheavy
+QUIT
+
+MINIMIZE
+  write restart coordinates unformatted real8 file "4aph_converted-impref.init_coord.rst"
+  input cntl mxcyc 100 rmscut 5.00000e-02 deltae 1.00000e-05
+  conjugate dx0 5.00000e-02 dxm 1.00000e+00
+  run
+  write restart coordinates unformatted real8 file "4aph_converted-impref.min0_coord.rst"
+  read restart coordinates unformatted real8 file "4aph_converted-impref.init_coord.rst"
+QUIT
+
+SETMODEL
+  setpotential
+    mmechanics
+    weight constraints buffer 10
+  quit
+  read parm file "paramstd.dat" noprint
+  energy parm dielectric 4 dist -
+   cutoff 10 residue
+  zonecons genbuffer name complex allheavy
+QUIT
+
+MINIMIZE
+  read restart coordinates unformatted real8 file "4aph_converted-impref.min0_coord.rst"
+  input cntl mxcyc 100 rmscut 5.000000e-02 deltae 1.000000e-05
+  conjugate dx0 5.000000e-02 dxm 1.000000e+00
+  run
+  write maestro file "4aph_converted-impref_ref0.mae"
+QUIT
+
+END
+ ---------------------------------------------------------------------------
+
+                             - End of input file -
+
+
+ ---------------------------------
+ Beginning IMPACT task: CREA
+ Beginning CREATE subtask BUIL                                                  
+ Beginning CREATE subtask BUIL                                                  
+%IMPACT-I(foldmain): calling OPLS_2005 atomtyping ...
+%IMPACT-I(foldmain): finished parameter assignment
+ Beginning CREATE subtask QUIT                                                  
+
+ ---------------------------------
+ Beginning IMPACT task: SETM
+ Beginning SETMODEL subtask SETP                                                
+ Beginning SETMODEL subtask READ                                                
+ Beginning SETMODEL subtask ENER                                                
+ Beginning SETMODEL subtask ZONE                                                
+ ZONE CONSTRAINTS: GENERAL BUFFER OPTION
+  BUFFER ALL HEAVY ATOMS OF SPECIE:COMPLEX             
+ 
+                     SUMMARY OF ZONE CONSTRAINTS BY REGION
+ 
+ 
+                               free       buffer        fixed
+ Number of atoms               5320         5192            0
+ Charge in region         843.79800   -853.79800      0.00000
+ ------------------------------------------------
+ 
+ Species COMPLEX             
+ Number of bonds free to move    10372
+ Number of angles free to move   17970
+ Number of torsions free to move  28073
+ Beginning SETMODEL subtask QUIT                                                
+ 
+ 
+   Term                    Weight              Function form       
+
+ Intramolecular terms for species name COMPLEX             
+   bond                     1.00000            Harmonic                      
+   angle                    1.00000            Harmonic                      
+   el14                     1.00000            1,4 electrostatics            
+   lj14                     1.00000            1,4 vdW - 6-12 pot            
+   el internal              1.00000            internal electrostatics       
+   lj internal              1.00000            internal vdW - 6-12 pot       
+   buffer constraint       10.00000            Harmonic                           0.000
+ 
+  Intermolecular terms for all species 
+   vdw                      1.00000            6-12 potential                
+   electrostatic            1.00000            Distance dependent dielectric 
+
+ ---------------------------------
+ Beginning IMPACT task: MINI
+ Beginning MINIMIZE subtask WRIT                                                
+%IMPACT-I (openwt): Request to open UNFORMATTED file 4aph_converted-impref.init_coord.rst on unit  21
+      Current coord. are written to file: "4aph_converted-impref.init_coord.rst"
+      Box dimensions not written
+ Beginning MINIMIZE subtask INPU                                                
+ Beginning MINIMIZE subtask CONJ                                                
+ Beginning MINIMIZE subtask RUN                                                 
+
+ Energy parameters
+ Residue cutoff used 
+
+
+ The non-bonded list cutoff          =   10.00000
+ The H-bond cutoff                   =    3.50000
+
+ The dielectric constant is distance dependent
+ The dielectric constant =    4.00000
+ Non-bonded list generated every         10 steps
+
+
+ Total number of atoms  = 10512
+
+
+ MINIMIZATION PARAMETERS
+
+ MAXIMUM NO. OF CYCLES =    100
+ ENERGY CRITERION =    0.10000E-04
+ RMS FORCE CRITERION =    0.50000E-01
+ CONJUGATE GRADIENT ONLY.
+   INITIAL STEPSIZE =    0.05000
+   LARGEST STEP SIZE =    1.00000
+   MAXIMUM NUMBER OF LINE SEARCH STEPS =     5
+ 
+ Neighbor List Cutoff Settings
+ ==================================
+ Cutoff radius:   10.0000000000000     
+ Update frequency: every           10  steps
+ Species   1 : Neighbors are calculated on a per residue basis
+ Species   1 : Cutoff by inter-atomic distances
+ 
+
+
+ Step number:          0         Non-bonded count:  3783973
+ E-pot        RMS grad     Max grad    
+  6.20635E+11  1.91819E+11  2.09962E+13
+ Bond         Angle        LJ-14        EL-14        LJ - 6-12    Electrost    HB - 1012    Buffer const
+  7.57002E+03  1.69669E+03  1.04352E+10  1.09577E+03  6.10199E+11 -3.25664E+03  0.00000E+00  0.00000E+00
+
+
+ Step number:         10         Non-bonded count:  3783973
+  1.05432E+04  6.29405E+01  4.36111E+03
+  7.69996E+03  1.88855E+03  4.60216E+03  1.04549E+03 -1.34901E+03 -3.45142E+03  0.00000E+00  1.07468E+02
+
+
+ Step number:         20         Non-bonded count:  3783314
+ -1.60142E+03  3.83782E+00  1.36657E+02
+  5.79758E+02  1.60201E+03  3.53489E+03  1.03727E+03 -5.18812E+03 -3.49303E+03  0.00000E+00  3.25810E+02
+
+
+ Step number:         30         Non-bonded count:  3776373
+ -2.86721E+03  2.32770E+00  1.08979E+02
+  3.77786E+02  1.38208E+03  3.17467E+03  1.02433E+03 -5.77757E+03 -3.60053E+03  0.00000E+00  5.52024E+02
+
+
+ Step number:         40         Non-bonded count:  3780133
+ -3.37659E+03  1.75314E+00  1.26760E+02
+  3.40138E+02  1.31448E+03  2.99541E+03  1.01080E+03 -6.15973E+03 -3.73079E+03  0.00000E+00  8.53098E+02

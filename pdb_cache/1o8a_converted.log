@@ -1,0 +1,80 @@
+
+Working on structure 1
+Fixing common structure mistakes...
+  No mistakes were found
+Pre-treating metals...
+Done treating metals
+Assigning bond orders...
+  Using CCD: True
+CCD template assignment successfully used for HET "NXA "
+  Assigned the following bonds (format: atom1, atom2, order): {(4757, 4756, 2), (4752, 4758, 2)}
+Adding hydrogens...
+Idealizing hydrogen temperature factor...
+Treating metals...
+Finding het groups...
+Finding het groups (for Epik)...
+Processing 11 het groups...
+  Using Epik with pH: 7.0
+        and pH Range: 2.0
+  Max states per het: 1
+Warning: Some atoms in het 1 had too many bonds. Will not generate states for this het.
+Running Epik on 9 het groups...
+  Waiting for epik...
+  Het A:ASN-NAG: keeping 1 of 7 states:
+    State penalty: 0.97 kcal/mol; H-Bond count: 0.
+  Het A:ASN-NAG: keeping 1 of 7 states:
+    State penalty: 0.97 kcal/mol; H-Bond count: 0.
+  Het A:ASN-NAG: keeping 1 of 7 states:
+    State penalty: 0.97 kcal/mol; H-Bond count: 0.
+  Het A:ASN-NAG: keeping 1 of 7 states:
+    State penalty: 0.97 kcal/mol; H-Bond count: 0.
+  Het A:ASN-NAG: keeping 1 of 7 states:
+    State penalty: 0.97 kcal/mol; H-Bond count: 0.
+  Het A:ACT (700): keeping all 1 state(s):
+    State penalty: 0.00 kcal/mol; H-Bond count: 1.
+  Het A:NXA (702): keeping 1 of 2 states:
+    State penalty: 0.01 kcal/mol; H-Bond count: 4.
+  Het A:CL (703): keeping all 1 state(s):
+    State penalty: -0.00 kcal/mol; H-Bond count: 0.
+  Het A:CL (704): keeping all 1 state(s):
+    State penalty: -0.00 kcal/mol; H-Bond count: 0.
+Running ProtAssign...
+  Using PROPKA with pH: 7.0
+  RUNNING: E:\Schrodinger\utilities\protassign.exe 1o8a_converted-protassign.mae 1o8a_converted-protassign-out.mae -NOJOBID -nowater -propka_pH 7.0
+Optimize H-bond job completed.
+Running restrained minimization...
+  RMSD: 0.3
+  Force field: 2005
+  all atoms
+run_mmlewis: Failed to generate a valid lewis structure.
+atomtype_parms_w(): warning: Structure does not appear to have a valid lewis structure
+Refinement level 0 failed: 256.  See 1o8a_converted-impref_ref0.out
+
+ERROR: Output from Impref is missing
+               Last 20 lines of 1o8a_converted-impref.log:
+    ******************************************************************************
+     MMSHARE_EXEC directory: E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+     Clock-based global random seed:     1753426775
+    Impact: WARNING mmlewis warning: Wrong Lewis structure in structure input file
+    mmlewis warning: with title: 1O8A
+    mmlewis warning: Problems were identified with the following atoms:
+    mmlewis warning:  4672 
+    mmlewis warning: Now attempting to fix the lewis structure.
+    Impact: FATAL mmlewis error: Problems remain with the following atoms:
+    mmlewis error:  4672
+    Impact: FATAL mmlewis_apply(): Unable to handle mol 1
+    Impact: FATAL mmlewis_apply(): Error in handling of full CT
+    %IMPACT-I(foldmain): calling OPLS_2005 atomtyping ...
+    %IMPACT-I(foldmain): parameter assignment not performed
+    %IMPACT-I (info): At line  10
+     %IMPACT-I: Any atom number reported in atomtyping error messages above
+      is  Impact's internal index, which may not correspond to the atom 
+     index in your file.
+    %IMPACT-E (die): At line  10
+     %IMPACT-E: CREATE: Molecule unsuitable for current force field.  To 
+     process this molecule, you must first fix the structure.
+    ******************************************************************************
+
+SKIPPING STRUCTURE 1
+
+NO OUTPUT STRUCTURES WERE WRITTEN

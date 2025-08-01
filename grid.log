@@ -1,0 +1,37 @@
+Glide version 81012 (mmshare version 44012)
+Copyright (c) Schrodinger, LLC.
+All Rights Reserved.
+
+--------------------------------------------------------------------------------
+JobId          : Xuanchu-0-688484df
+Name           : grid
+Program        : Glide
+MMshareExec    : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Host           : Xuanchu
+Dir            : E:\huashi(1)\huashi
+HostEntry      : localhost
+JobHost        : Xuanchu
+JobDir         : C:\Users\Wenzhong\AppData\Local\Schrodinger\tmp\grid
+JobMMshareExec : E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+Commandline    : E:\Schrodinger\glide.exe -OVERWRITE -adjust -HOST localhost:16 C:\Users\Wenzhong\AppData\Local\Temp\schrodinger_xtfi6x4n\docking_output\grid.in
+StartTime      : 2025-07-26-15:33:52
+--------------------------------------------------------------------------------
+
+Calling OPLS3e atomtyping ...
+Finished parameter assignment
+ VdW radii of protein atoms scaled by    1.00000000000000     
+ Charge cutoff for polarity  0.250000000000000     
+
+Glide received INT signal (interrupt request). This usually occurs
+when 'jobcontrol -kill' is run, or the 'Kill' button in the Maestro
+Monitoring panel is clicked, but it may also occur when ^C is pressed
+when running outside of jobcontrol.
+Glide is now shutting down.  If you do not know why this job was
+stopped, ask your system administrator if the machine or job queue
+was shut down. Otherwise, contact Schrodinger at help@schrodinger.com.
+forrtl: error (200): program aborting due to control-C event
+Image              PC                Routine            Line        Source             
+libifcoremd.dll    00007FFF3C897914  Unknown               Unknown  Unknown
+KERNELBASE.dll     00007FF91DF84977  Unknown               Unknown  Unknown
+KERNEL32.DLL       00007FF91F68259D  Unknown               Unknown  Unknown
+ntdll.dll          00007FF92066AF58  Unknown               Unknown  Unknown

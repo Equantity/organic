@@ -1,0 +1,409 @@
+ Entering IMPACT execution environment 
+ Date: Friday, July 25 2025, at 15:31:23 ?D1¨²¡À¨º¡Á?¨º¡À??
+ ---------------------------------------------------------------------------
+ Impact version 81012
+ mmshare version        44012
+ Copyright (c) Schrodinger, LLC.
+ All Rights Reserved.
+
+ For hardware platform Windows-x64
+ Compiled on: Mon, Nov 12, 2018 6:51:43 PM
+ Windows Host: Xuanchu
+ Job Name: 4aph_converted-impref_ref0
+ SCHRODINGER  directory: E:\Schrodinger
+ IMPACT_EXEC  directory: E:\Schrodinger\impact-v8.1\bin\Windows-x64
+ MMSHARE_EXEC directory: E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+
+ This software contains material that is a copyrighted
+ work of, and that is licensed from, Rutgers,
+ the State University of New Jersey.
+
+ This software is provided under license and may be 
+ used, copied, transmitted, and stored only in accordance
+ with the terms and conditions of that license.
+ ---------------------------------------------------------------------------
+
+ Job title:        "4aph_converted-impref minimization, level 0"
+ Main output file: 4aph_converted-impref_ref0.out
+
+ Clock-based global random seed:     1753428683
+
+                             - Input command file -
+ ---------------------------------------------------------------------------
+write file "4aph_converted-impref_ref0.out" -
+  title "4aph_converted-impref minimization, level 0" *
+
+
+SET FFIELD OPLS_2005
+
+CREATE
+build primary name complex type auto read maestro file -
+     "4aph_converted-impref.mae"
+  build types name complex
+QUIT
+
+SETMODEL
+  setpotential
+    mmechanics  notors all
+    weight constraints buffer 10
+  quit
+  read parm file "paramstd.dat" noprint
+  energy parm dielectric 4 dist -
+   listupdate 10 -
+   cutoff 10 residue
+  zonecons genbuffer name complex allheavy
+QUIT
+
+MINIMIZE
+  write restart coordinates unformatted real8 file "4aph_converted-impref.init_coord.rst"
+  input cntl mxcyc 100 rmscut 5.00000e-02 deltae 1.00000e-05
+  conjugate dx0 5.00000e-02 dxm 1.00000e+00
+  run
+  write restart coordinates unformatted real8 file "4aph_converted-impref.min0_coord.rst"
+  read restart coordinates unformatted real8 file "4aph_converted-impref.init_coord.rst"
+QUIT
+
+SETMODEL
+  setpotential
+    mmechanics
+    weight constraints buffer 10
+  quit
+  read parm file "paramstd.dat" noprint
+  energy parm dielectric 4 dist -
+   cutoff 10 residue
+  zonecons genbuffer name complex allheavy
+QUIT
+
+MINIMIZE
+  read restart coordinates unformatted real8 file "4aph_converted-impref.min0_coord.rst"
+  input cntl mxcyc 100 rmscut 5.000000e-02 deltae 1.000000e-05
+  conjugate dx0 5.000000e-02 dxm 1.000000e+00
+  run
+  write maestro file "4aph_converted-impref_ref0.mae"
+QUIT
+
+END
+ ---------------------------------------------------------------------------
+
+                             - End of input file -
+
+
+ ---------------------------------
+ Beginning IMPACT task: CREA
+ Beginning CREATE subtask BUIL                                                  
+ Beginning CREATE subtask BUIL                                                  
+%IMPACT-I(foldmain): calling OPLS_2005 atomtyping ...
+%IMPACT-I(foldmain): finished parameter assignment
+ Beginning CREATE subtask QUIT                                                  
+
+ ---------------------------------
+ Beginning IMPACT task: SETM
+ Beginning SETMODEL subtask SETP                                                
+ Beginning SETMODEL subtask READ                                                
+ Beginning SETMODEL subtask ENER                                                
+ Beginning SETMODEL subtask ZONE                                                
+ ZONE CONSTRAINTS: GENERAL BUFFER OPTION
+  BUFFER ALL HEAVY ATOMS OF SPECIE:COMPLEX             
+ 
+                     SUMMARY OF ZONE CONSTRAINTS BY REGION
+ 
+ 
+                               free       buffer        fixed
+ Number of atoms               5320         5192            0
+ Charge in region         843.79800   -853.79800      0.00000
+ ------------------------------------------------
+ 
+ Species COMPLEX             
+ Number of bonds free to move    10372
+ Number of angles free to move   17970
+ Number of torsions free to move  28073
+ Beginning SETMODEL subtask QUIT                                                
+ 
+ 
+   Term                    Weight              Function form       
+
+ Intramolecular terms for species name COMPLEX             
+   bond                     1.00000            Harmonic                      
+   angle                    1.00000            Harmonic                      
+   el14                     1.00000            1,4 electrostatics            
+   lj14                     1.00000            1,4 vdW - 6-12 pot            
+   el internal              1.00000            internal electrostatics       
+   lj internal              1.00000            internal vdW - 6-12 pot       
+   buffer constraint       10.00000            Harmonic                           0.000
+ 
+  Intermolecular terms for all species 
+   vdw                      1.00000            6-12 potential                
+   electrostatic            1.00000            Distance dependent dielectric 
+
+ ---------------------------------
+ Beginning IMPACT task: MINI
+ Beginning MINIMIZE subtask WRIT                                                
+%IMPACT-I (openwt): Request to open UNFORMATTED file 4aph_converted-impref.init_coord.rst on unit  21
+      Current coord. are written to file: "4aph_converted-impref.init_coord.rst"
+      Box dimensions not written
+ Beginning MINIMIZE subtask INPU                                                
+ Beginning MINIMIZE subtask CONJ                                                
+ Beginning MINIMIZE subtask RUN                                                 
+
+ Energy parameters
+ Residue cutoff used 
+
+
+ The non-bonded list cutoff          =   10.00000
+ The H-bond cutoff                   =    3.50000
+
+ The dielectric constant is distance dependent
+ The dielectric constant =    4.00000
+ Non-bonded list generated every         10 steps
+
+
+ Total number of atoms  = 10512
+
+
+ MINIMIZATION PARAMETERS
+
+ MAXIMUM NO. OF CYCLES =    100
+ ENERGY CRITERION =    0.10000E-04
+ RMS FORCE CRITERION =    0.50000E-01
+ CONJUGATE GRADIENT ONLY.
+   INITIAL STEPSIZE =    0.05000
+   LARGEST STEP SIZE =    1.00000
+   MAXIMUM NUMBER OF LINE SEARCH STEPS =     5
+ 
+ Neighbor List Cutoff Settings
+ ==================================
+ Cutoff radius:   10.0000000000000     
+ Update frequency: every           10  steps
+ Species   1 : Neighbors are calculated on a per residue basis
+ Species   1 : Cutoff by inter-atomic distances
+ 
+
+
+ Step number:          0         Non-bonded count:  3783973
+ E-pot        RMS grad     Max grad    
+  6.20635E+11  1.91819E+11  2.09962E+13
+ Bond         Angle        LJ-14        EL-14        LJ - 6-12    Electrost    HB - 1012    Buffer const
+  7.57002E+03  1.69669E+03  1.04352E+10  1.09577E+03  6.10199E+11 -3.25664E+03  0.00000E+00  0.00000E+00
+
+
+ Step number:         10         Non-bonded count:  3783973
+  1.05432E+04  6.29405E+01  4.36111E+03
+  7.69996E+03  1.88855E+03  4.60216E+03  1.04549E+03 -1.34901E+03 -3.45142E+03  0.00000E+00  1.07468E+02
+
+
+ Step number:         20         Non-bonded count:  3783314
+ -1.60142E+03  3.83782E+00  1.36657E+02
+  5.79758E+02  1.60201E+03  3.53489E+03  1.03727E+03 -5.18812E+03 -3.49303E+03  0.00000E+00  3.25810E+02
+
+
+ Step number:         30         Non-bonded count:  3776373
+ -2.86721E+03  2.32770E+00  1.08979E+02
+  3.77786E+02  1.38208E+03  3.17467E+03  1.02433E+03 -5.77757E+03 -3.60053E+03  0.00000E+00  5.52024E+02
+
+
+ Step number:         40         Non-bonded count:  3780133
+ -3.37659E+03  1.75314E+00  1.26760E+02
+  3.40138E+02  1.31448E+03  2.99541E+03  1.01080E+03 -6.15973E+03 -3.73079E+03  0.00000E+00  8.53098E+02
+
+
+ Step number:         50         Non-bonded count:  3782808
+ -3.65741E+03  1.32006E+00  5.58725E+01
+  3.06999E+02  1.22449E+03  2.99312E+03  1.01101E+03 -6.25126E+03 -3.87878E+03  0.00000E+00  9.37015E+02
+
+
+ Step number:         60         Non-bonded count:  3779584
+ -4.03235E+03  1.54980E+00  4.77502E+01
+  2.27706E+02  1.04035E+03  2.97207E+03  1.01353E+03 -6.24684E+03 -3.99090E+03  0.00000E+00  9.51728E+02
+
+
+ Step number:         70         Non-bonded count:  3777580
+ -4.23610E+03  1.20996E+00  5.70908E+01
+  2.12174E+02  9.79210E+02  2.95242E+03  1.01302E+03 -6.26430E+03 -4.04635E+03  0.00000E+00  9.17729E+02
+
+
+ Step number:         80         Non-bonded count:  3780570
+ -4.36786E+03  7.72631E-01  4.02180E+01
+  2.04375E+02  9.48094E+02  2.94947E+03  1.01366E+03 -6.25835E+03 -4.09881E+03  0.00000E+00  8.73705E+02
+
+
+ Step number:         90         Non-bonded count:  3781294
+ -4.43973E+03  7.19512E-01  3.69283E+01
+  1.96994E+02  9.37548E+02  2.96458E+03  1.01405E+03 -6.23610E+03 -4.15079E+03  0.00000E+00  8.33984E+02
+  MAXIMUM NUMBER OF CYCLES EXCEEDED
+
+
+ Step number:        100         Non-bonded count:  3781102
+ -4.50054E+03  6.22143E-01  3.04747E+01
+  1.96819E+02  9.33847E+02  2.95911E+03  1.01381E+03 -6.24675E+03 -4.20095E+03  0.00000E+00  8.43562E+02
+  TOTAL NUMBER OF ENERGY EVALUATIONS          413
+
+
+ Step number:        100         Non-bonded count:  3782518
+ -4.50107E+03  6.22160E-01  3.04747E+01
+ Bond         Angle        LJ-14        EL-14        LJ - 6-12    Electrost    HB - 1012    Buffer const
+  1.96819E+02  9.33847E+02  2.95911E+03  1.01381E+03 -6.24678E+03 -4.20144E+03  0.00000E+00  8.43562E+02
+ Beginning MINIMIZE subtask WRIT                                                
+%IMPACT-I (openwt): Request to open UNFORMATTED file 4aph_converted-impref.min0_coord.rst on unit  21
+      Current coord. are written to file: "4aph_converted-impref.min0_coord.rst"
+      Box dimensions not written
+ Beginning MINIMIZE subtask READ                                                
+      Current coordinates are read from file: "4aph_converted-impref.init_coord.rst"
+      Box dimensions not read
+%IMPACT-I (readhead): After reading the header for file 21 the data are:
+
+ n first con.  timestep  nwrit    ntrjct   nspec  nmole(i)
+         0     0.00000       1       0       1       1
+                                                  natom(i)
+                                                10512
+  Format: REAL8 Box:           0
+  itrjhdr:            1
+ Beginning MINIMIZE subtask QUIT                                                
+
+ ---------------------------------
+ Beginning IMPACT task: SETM
+ Beginning SETMODEL subtask SETP                                                
+ Beginning SETMODEL subtask READ                                                
+ Beginning SETMODEL subtask ENER                                                
+ Beginning SETMODEL subtask ZONE                                                
+ ZONE CONSTRAINTS: GENERAL BUFFER OPTION
+  BUFFER ALL HEAVY ATOMS OF SPECIE:COMPLEX             
+ 
+                     SUMMARY OF ZONE CONSTRAINTS BY REGION
+ 
+ 
+                               free       buffer        fixed
+ Number of atoms               5320         5192            0
+ Charge in region         843.79800   -853.79800      0.00000
+ ------------------------------------------------
+ 
+ Species COMPLEX             
+ Number of bonds free to move    10372
+ Number of angles free to move   17970
+ Number of torsions free to move  28073
+ Beginning SETMODEL subtask QUIT                                                
+ 
+ 
+   Term                    Weight              Function form       
+
+ Intramolecular terms for species name COMPLEX             
+   bond                     1.00000            Harmonic                      
+   angle                    1.00000            Harmonic                      
+   torsion                  1.00000            Fourier                       
+   el14                     1.00000            1,4 electrostatics            
+   lj14                     1.00000            1,4 vdW - 6-12 pot            
+   el internal              1.00000            internal electrostatics       
+   lj internal              1.00000            internal vdW - 6-12 pot       
+   buffer constraint       10.00000            Harmonic                           0.000
+ 
+  Intermolecular terms for all species 
+   vdw                      1.00000            6-12 potential                
+   electrostatic            1.00000            Distance dependent dielectric 
+
+ ---------------------------------
+ Beginning IMPACT task: MINI
+ Beginning MINIMIZE subtask READ                                                
+      Current coordinates are read from file: "4aph_converted-impref.min0_coord.rst"
+      Box dimensions not read
+%IMPACT-I (readhead): After reading the header for file 21 the data are:
+
+ n first con.  timestep  nwrit    ntrjct   nspec  nmole(i)
+       100     0.00000       1       0       1       1
+                                                  natom(i)
+                                                10512
+  Format: REAL8 Box:           0
+  itrjhdr:            1
+ Beginning MINIMIZE subtask INPU                                                
+ Beginning MINIMIZE subtask CONJ                                                
+ Beginning MINIMIZE subtask RUN                                                 
+
+ Energy parameters
+ Residue cutoff used 
+
+
+ The non-bonded list cutoff          =   10.00000
+ The H-bond cutoff                   =    3.50000
+
+ The dielectric constant is distance dependent
+ The dielectric constant =    4.00000
+ Non-bonded list generated every         10 steps
+
+
+ Total number of atoms  = 10512
+
+
+ MINIMIZATION PARAMETERS
+
+ MAXIMUM NO. OF CYCLES =    100
+ ENERGY CRITERION =    0.10000E-04
+ RMS FORCE CRITERION =    0.50000E-01
+ CONJUGATE GRADIENT ONLY.
+   INITIAL STEPSIZE =    0.05000
+   LARGEST STEP SIZE =    1.00000
+   MAXIMUM NUMBER OF LINE SEARCH STEPS =     5
+ 
+ Neighbor List Cutoff Settings
+ ==================================
+ Cutoff radius:   10.0000000000000     
+ Update frequency: every           10  steps
+ Species   1 : Neighbors are calculated on a per residue basis
+ Species   1 : Cutoff by inter-atomic distances
+ 
+
+
+ Step number:          0         Non-bonded count:  3782518
+ E-pot        RMS grad     Max grad    
+  2.48019E+02  5.51718E+00  5.73415E+01
+ Bond         Angle        Dihedral     LJ-14        EL-14        LJ - 6-12    Electrost    HB - 1012    Buffer const
+  1.96819E+02  9.33847E+02  4.74909E+03  2.95911E+03  1.01381E+03 -6.24678E+03 -4.20144E+03  0.00000E+00  8.43562E+02
+
+
+ Step number:         10         Non-bonded count:  3782518
+ -1.66609E+03  1.78421E+00  4.09215E+01
+  2.39630E+02  1.00031E+03  2.45642E+03  3.02740E+03  1.01782E+03 -6.09041E+03 -4.16123E+03  0.00000E+00  8.43968E+02
+
+
+ Step number:         20         Non-bonded count:  3779665
+ -1.94619E+03  1.13798E+00  2.19989E+01
+  2.20837E+02  9.76826E+02  2.17407E+03  3.05891E+03  1.02145E+03 -6.08231E+03 -4.13375E+03  0.00000E+00  8.17788E+02
+
+
+ Step number:         30         Non-bonded count:  3777497
+ -2.04651E+03  7.66514E-01  4.36719E+01
+  2.12534E+02  9.90620E+02  2.06407E+03  3.06086E+03  1.02389E+03 -6.08759E+03 -4.12522E+03  0.00000E+00  8.14338E+02
+
+
+ Step number:         40         Non-bonded count:  3777472
+ -2.09952E+03  6.00163E-01  1.67235E+01
+  2.13263E+02  1.00919E+03  1.99141E+03  3.05389E+03  1.02208E+03 -6.07741E+03 -4.13529E+03  0.00000E+00  8.23346E+02
+
+
+ Step number:         50         Non-bonded count:  3775360
+ -2.13318E+03  4.29884E-01  2.12565E+01
+  2.14879E+02  1.02931E+03  1.95548E+03  3.04419E+03  1.02111E+03 -6.06275E+03 -4.15807E+03  0.00000E+00  8.22667E+02
+
+
+ Step number:         60         Non-bonded count:  3775773
+ -2.15640E+03  3.90541E-01  1.10179E+01
+  2.14723E+02  1.03505E+03  1.94709E+03  3.04377E+03  1.02132E+03 -6.05428E+03 -4.18118E+03  0.00000E+00  8.17109E+02
+
+
+ Step number:         70         Non-bonded count:  3776900
+ -2.17559E+03  3.59098E-01  1.39214E+01
+  2.13749E+02  1.02928E+03  1.94841E+03  3.04590E+03  1.02169E+03 -6.05150E+03 -4.19986E+03  0.00000E+00  8.16751E+02
+
+
+ Step number:         80         Non-bonded count:  3776187
+ -2.19118E+03  3.13403E-01  1.03099E+01
+  2.13795E+02  1.02506E+03  1.95255E+03  3.04514E+03  1.02177E+03 -6.05356E+03 -4.21257E+03  0.00000E+00  8.16641E+02
+
+
+ Step number:         90         Non-bonded count:  3776086
+ -2.20266E+03  2.84132E-01  8.98787E+00
+  2.13038E+02  1.02151E+03  1.95440E+03  3.04651E+03  1.02202E+03 -6.05342E+03 -4.22078E+03  0.00000E+00  8.14067E+02
+  MAXIMUM NUMBER OF CYCLES EXCEEDED
+
+
+ Step number:        100         Non-bonded count:  3776779
+ -2.21350E+03  2.62600E-01  5.28574E+00
+  2.13269E+02  1.02127E+03  1.95329E+03  3.04769E+03  1.02197E+03 -6.05557E+03 -4.22879E+03  0.00000E+00  8.13366E+02
+  TOTAL NUMBER OF ENERGY EVALUATIONS          274

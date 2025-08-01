@@ -1,0 +1,74 @@
+ Entering IMPACT execution environment 
+ Date: Friday, July 25 2025, at 15:53:02 ?D1¨²¡À¨º¡Á?¨º¡À??
+ ---------------------------------------------------------------------------
+ Impact version 81012
+ mmshare version        44012
+ Copyright (c) Schrodinger, LLC.
+ All Rights Reserved.
+
+ For hardware platform Windows-x64
+ Compiled on: Mon, Nov 12, 2018 6:51:43 PM
+ Windows Host: Xuanchu
+ Job Name: 4aph_converted-impref_ref2
+ SCHRODINGER  directory: E:\Schrodinger
+ IMPACT_EXEC  directory: E:\Schrodinger\impact-v8.1\bin\Windows-x64
+ MMSHARE_EXEC directory: E:\Schrodinger\mmshare-v4.4\bin\Windows-x64
+
+ This software contains material that is a copyrighted
+ work of, and that is licensed from, Rutgers,
+ the State University of New Jersey.
+
+ This software is provided under license and may be 
+ used, copied, transmitted, and stored only in accordance
+ with the terms and conditions of that license.
+ ---------------------------------------------------------------------------
+
+ Job title:        "4aph_converted-impref minimization, level 2"
+ Main output file: 4aph_converted-impref_ref2.out
+
+ Clock-based global random seed:     1753429982
+
+                             - Input command file -
+ ---------------------------------------------------------------------------
+write file "4aph_converted-impref_ref2.out" -
+  title "4aph_converted-impref minimization, level 2" *
+
+
+SET FFIELD OPLS_2005
+
+CREATE
+build primary name complex type auto read maestro file -
+     "4aph_converted-impref_ref1.mae"
+  build types name complex
+QUIT
+
+SETMODEL
+  setpotential
+    mmechanics
+    weight constraints buffer 1
+  quit
+  read parm file "paramstd.dat" noprint
+  energy parm dielectric 4 dist -
+   listupdate 10 -
+   cutoff 10 residue
+  zonecons genbuffer name complex allheavy
+QUIT
+
+MINIMIZE
+  input cntl mxcyc 100 rmscut 5.00000e-02 deltae 1.00000e-05
+  conjugate dx0 5.00000e-02 dxm 1.00000e+00
+  run
+  write maestro file "4aph_converted-impref_ref2.mae"
+QUIT
+
+END
+ ---------------------------------------------------------------------------
+
+                             - End of input file -
+
+
+ ---------------------------------
+ Beginning IMPACT task: CREA
+ Beginning CREATE subtask BUIL                                                  
+ Beginning CREATE subtask BUIL                                                  
+%IMPACT-I(foldmain): calling OPLS_2005 atomtyping ...

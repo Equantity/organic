@@ -1,0 +1,14 @@
+*** Filesystem information:
+Drive Drive Type File System Total Space(GB) Free Space(GB)
+----- ---------- ----------- --------------- --------------
+C     FIXED      NTFS        299.25          2.76          
+D     FIXED      NTFS        153.79          12.83         
+E     FIXED      NTFS        931.50          129.21        
+
+*** Memory information:
+         Total(MB)  Available(MB)
+         ---------- ----------
+Physical 15613      1075      
+PageFile 39165      9728      
+Virtual  134217727  134213466 
+

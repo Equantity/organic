@@ -1,0 +1,2436 @@
+  Running PropKa to get pKas
+
+Clusters to optimize:
+    Cluster 1:
+        A:GLN 56 
+        A:ASP 52 
+    Cluster 2:
+        A:ASN 60 
+    Cluster 3:
+        A:ASN 66 
+        A:ASN 70 
+    Cluster 4:
+        A:ASN 68 
+    Cluster 5:
+        A:GLN 83 
+    Cluster 6:
+        A:ASN 85 
+        A:TYR 62 : HH 
+    Cluster 7:
+        A:GLN 87 
+        A:GLU 61 
+        A:LYS 84 
+    Cluster 8:
+        A:ASN 90 
+    Cluster 9:
+        A:GLN 98 
+        A:LYS 94 
+    Cluster 10:
+        A:ASN 105 
+    Cluster 11:
+        A:GLN 106 
+    Cluster 12:
+        A:GLN 108 
+    Cluster 13:
+        A:GLN 120 
+    Cluster 14:
+        A:GLN 130 
+    Cluster 15:
+        A:ASN 136 
+    Cluster 16:
+        A:ASN 155 
+    Cluster 17:
+        A:GLN 160 
+        A:GLU 349 
+        A:LYS 343 
+    Cluster 18:
+        A:ASN 167 
+    Cluster 19:
+        A:GLN 195 
+    Cluster 20:
+        A:ASN 205 
+    Cluster 21:
+        A:GLN 206 
+        A:GLU 131 
+    Cluster 22:
+        A:ASN 211 
+        A:GLU 123 
+        A:ASP 121 
+        A:SER 222 : HG 
+        A:TYR 213 : HH 
+    Cluster 23:
+        A:GLN 231 
+    Cluster 24:
+        A:GLN 238 
+        A:GLU 234 
+        A:TYR 462 : HH 
+        A:GLN 466 
+        A:GLN 241 
+    Cluster 25:
+        A:ASN 246 
+        A:ASN 607 
+    Cluster 26:
+        A:GLN 262 
+    Cluster 27:
+        A:ASN 265 
+        A:GLN 618 
+    Cluster 28:
+        A:ASN 277 
+        A:TYR 520 : HH 
+        A:THR 282 : HG1
+        P:HID 6 
+        A:LYS 511 
+        A:GLN 281 
+    Cluster 29:
+        A:ASN 285 
+        A:GLU 376 
+    Cluster 30:
+        A:GLN 308 
+        A:ASN 431 
+    Cluster 31:
+        A:ASN 337 
+    Cluster 32:
+        A:ASN 361 
+    Cluster 33:
+        A:GLN 369 
+        A:THR 371 : HG1
+    Cluster 34:
+        A:ASN 374 
+        A:ASP 377 
+        A:THR 372 : HG1
+    Cluster 35:
+        A:GLN 389 
+        A:LYS 567 
+        A:GLN 393 
+    Cluster 36:
+        A:ASN 406 
+    Cluster 37:
+        A:ASN 445 
+        A:TYR 287 : HH 
+    Cluster 38:
+        A:ASN 480 
+    Cluster 39:
+        A:ASN 482 
+        A:ASP 507 
+    Cluster 40:
+        A:GLN 483 
+    Cluster 41:
+        A:GLN 493 
+    Cluster 42:
+        A:GLN 503 
+    Cluster 43:
+        A:GLN 530 
+        A:ASP 415 
+        A:GLU 411 
+        A:GLU 384 
+        A:SER 526 : HG 
+        A:TYR 394 : HH 
+        A:HID 410 
+        A:HID 387 
+        A:HID 383 
+        A:LYS 454 
+    Cluster 44:
+        A:GLN 532 
+        A:THR 582 : HG1
+        A:GLN 584 
+    Cluster 45:
+        A:GLN 539 
+    Cluster 46:
+        A:GLN 554 
+    Cluster 47:
+        A:GLN 560 
+    Cluster 48:
+        A:GLN 579 
+    Cluster 49:
+        A:ASN 586 
+    Cluster 50:
+        A:ASN 620 
+    Cluster 51:
+        A:ASN 624 
+    Cluster 52:
+        A:LYS 46 
+    Cluster 53:
+        A:LYS 79 
+    Cluster 54:
+        A:LYS 101 
+    Cluster 55:
+        A:LYS 113 
+    Cluster 56:
+        A:LYS 117 
+        A:GLU 225 
+    Cluster 57:
+        A:LYS 118 
+        A:GLU 403 
+    Cluster 58:
+        A:LYS 137 
+        A:ASP 141 
+    Cluster 59:
+        A:LYS 174 
+    Cluster 60:
+        A:LYS 188 
+    Cluster 61:
+        A:LYS 199 
+        A:GLU 202 
+    Cluster 62:
+        A:LYS 307 
+    Cluster 63:
+        A:LYS 317 
+    Cluster 64:
+        A:LYS 338 
+    Cluster 65:
+        A:LYS 363 
+    Cluster 66:
+        A:LYS 368 
+        A:SER 355 : HG 
+    Cluster 67:
+        A:LYS 395 
+    Cluster 68:
+        A:LYS 425 
+    Cluster 69:
+        A:LYS 449 
+        A:PE4 1629 : HO6
+        A:PE4 1629 : HO1
+    Cluster 70:
+        A:LYS 478 
+    Cluster 71:
+        A:LYS 491 
+        A:TYR 492 : HH 
+    Cluster 72:
+        A:LYS 549 
+    Cluster 73:
+        A:LYS 556 
+    Cluster 74:
+        A:LYS 597 
+        A:ASP 601 
+    Cluster 75:
+        A:LYS 613 
+    Cluster 76:
+        A:HID 91 
+        A:TYR 95 : HH 
+        A:SER 55 : HG 
+        A:THR 54 : HG1
+        A:TYR 51 : HH 
+    Cluster 77:
+        A:HID 153 
+    Cluster 78:
+        A:HID 248 
+        A:TYR 244 : HH 
+    Cluster 79:
+        A:HID 256 
+    Cluster 80:
+        A:HID 258 
+    Cluster 81:
+        A:HID 263 
+    Cluster 82:
+        A:HID 273 
+        A:TYR 175 : HH 
+    Cluster 83:
+        A:HID 353 
+        A:TYR 523 : HH 
+        A:HID 513 
+    Cluster 84:
+        A:HID 382 
+    Cluster 85:
+        A:HID 426 
+        A:ASP 551 
+        A:SER 420 : HG 
+        A:HID 534 
+    Cluster 86:
+        A:HID 428 
+    Cluster 87:
+        A:HID 442 
+    Cluster 88:
+        A:HID 543 
+    Cluster 89:
+        A:HID 548 
+        A:ASP 443 
+    Cluster 90:
+        A:HID 610 
+        A:GLU 606 
+    Cluster 91:
+        A:SER 45 : HG 
+    Cluster 92:
+        A:TYR 69 : HH 
+        A:THR 144 : HG1
+    Cluster 93:
+        A:THR 71 : HG1
+    Cluster 94:
+        A:THR 74 : HG1
+        A:GLU 76 
+        A:NAG 1630 : HO6
+        A:THR 77 : HG1
+    Cluster 95:
+        A:THR 75 : HG1
+    Cluster 96:
+        A:SER 78 : HG 
+    Cluster 97:
+        A:THR 92 : HG1
+    Cluster 98:
+        A:THR 97 : HG1
+    Cluster 99:
+        A:THR 110 : HG1
+    Cluster 100:
+        A:THR 111 : HG1
+    Cluster 101:
+        A:TYR 135 : HH 
+    Cluster 102:
+        A:THR 145 : HG1
+    Cluster 103:
+        A:TYR 146 : HH 
+    Cluster 104:
+        A:SER 147 : HG 
+        A:GLU 143 
+        A:SER 516 : HG 
+    Cluster 105:
+        A:THR 150 : HG1
+    Cluster 106:
+        A:SER 157 : HG 
+    Cluster 107:
+        A:THR 166 : HG1
+    Cluster 108:
+        A:THR 171 : HG1
+    Cluster 109:
+        A:SER 172 : HG 
+    Cluster 110:
+        A:TYR 197 : HH 
+    Cluster 111:
+        A:TYR 200 : HH 
+        A:SER 517 : HG 
+    Cluster 112:
+        A:SER 219 : HG 
+    Cluster 113:
+        A:TYR 224 : HH 
+    Cluster 114:
+        A:THR 226 : HG1
+    Cluster 115:
+        A:SER 228 : HG 
+        A:ASP 232 
+    Cluster 116:
+        A:TYR 250 : HH 
+    Cluster 117:
+        A:TYR 259 : HH 
+    Cluster 118:
+        A:SER 284 : HG 
+    Cluster 119:
+        A:SER 295 : HG 
+        A:GLU 441 
+    Cluster 120:
+        A:SER 298 : HG 
+    Cluster 121:
+        A:THR 301 : HG1
+    Cluster 122:
+        A:THR 302 : HG1
+    Cluster 123:
+        A:THR 311 : HG1
+    Cluster 124:
+        A:THR 324 : HG1
+    Cluster 125:
+        A:SER 325 : HG 
+    Cluster 126:
+        A:SER 339 : HG 
+    Cluster 127:
+        A:THR 345 : HG1
+    Cluster 128:
+        A:TYR 360 : HH 
+    Cluster 129:
+        A:TYR 390 : HH 
+    Cluster 130:
+        A:SER 422 : HG 
+    Cluster 131:
+        A:THR 423 : HG1
+    Cluster 132:
+        A:SER 429 : HG 
+    Cluster 133:
+        A:SER 434 : HG 
+    Cluster 134:
+        A:SER 439 : HG 
+    Cluster 135:
+        A:SER 461 : HG 
+    Cluster 136:
+        A:SER 475 : HG 
+        A:ASP 473 
+    Cluster 137:
+        A:THR 477 : HG1
+        A:GLU 479 
+    Cluster 138:
+        A:TYR 481 : HH 
+    Cluster 139:
+        A:SER 487 : HG 
+        A:GLU 484 
+    Cluster 140:
+        A:CYS 496 : HG 
+    Cluster 141:
+        A:THR 502 : HG1
+        A:ASP 505 
+    Cluster 142:
+        A:THR 544 : HG1
+    Cluster 143:
+        A:TYR 553 : HH 
+    Cluster 144:
+        A:SER 555 : HG 
+        A:GLU 557 
+    Cluster 145:
+        A:THR 564 : HG1
+    Cluster 146:
+        A:SER 571 : HG 
+    Cluster 147:
+        A:SER 588 : HG 
+        A:SER 590 : HG 
+    Cluster 148:
+        A:SER 594 : HG 
+    Cluster 149:
+        A:TYR 595 : HH 
+    Cluster 150:
+        A:THR 605 : HG1
+    Cluster 151:
+        A:TYR 619 : HH 
+    Cluster 152:
+        A:THR 622 : HG1
+    Cluster 153:
+        A:SER 625 : HG 
+    Cluster 154:
+        P:TYR 4 : HH 
+    Cluster 155:
+        B:NAG 1 : HO3
+        B:NAG 2 : HO6
+    Cluster 156:
+        B:NAG 1 : HO6
+    Cluster 157:
+        B:NAG 2 : HO3
+        B:BMA 3 : HO6
+        B:BMA 3 : HO4
+        B:BMA 3 : HO3
+        B:BMA 3 : HO2
+    Cluster 158:
+        A:NAG 1630 : HO3
+        A:NAG 1630 : HO4
+    Cluster 159:
+        A:ASP 40 
+    Cluster 160:
+        A:GLU 41 
+    Cluster 161:
+        A:GLU 43 
+    Cluster 162:
+        A:GLU 49 
+    Cluster 163:
+        A:GLU 50 
+    Cluster 164:
+        A:GLU 64 
+    Cluster 165:
+        A:ASP 103 
+    Cluster 166:
+        A:GLU 133 
+    Cluster 167:
+        A:GLU 134 
+    Cluster 168:
+        A:GLU 162 
+    Cluster 169:
+        A:ASP 164 
+    Cluster 170:
+        A:GLU 176 
+    Cluster 171:
+        A:ASP 177 
+    Cluster 172:
+        A:GLU 183 
+        A:ASP 187 
+    Cluster 173:
+        A:ASP 215 
+    Cluster 174:
+        A:ASP 218 
+    Cluster 175:
+        A:GLU 230 
+    Cluster 176:
+        A:GLU 239 
+    Cluster 177:
+        A:GLU 267 
+    Cluster 178:
+        A:ASP 288 
+    Cluster 179:
+        A:ASP 300 
+    Cluster 180:
+        A:GLU 303 
+    Cluster 181:
+        A:GLU 318 
+        A:ASP 321 
+    Cluster 182:
+        A:ASP 320 
+    Cluster 183:
+        A:GLU 334 
+        A:ASP 364 
+    Cluster 184:
+        A:GLU 342 
+    Cluster 185:
+        A:ASP 346 
+    Cluster 186:
+        A:ASP 358 
+    Cluster 187:
+        A:ASP 396 
+    Cluster 188:
+        A:ASP 440 
+    Cluster 189:
+        A:ASP 453 
+    Cluster 190:
+        A:ASP 465 
+    Cluster 191:
+        A:GLU 535 
+    Cluster 192:
+        A:GLU 576 
+    Cluster 193:
+        A:GLU 608 
+    Cluster 194:
+        A:GLU 612 
+
+Working on cluster #1...
+    A:GLN 56  : 2 states
+    A:ASP 52  : 3 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:GLN 56  : No Flip
+    A:ASP 52  : Charged (pKa = 5.63)
+
+Working on cluster #2...
+    A:ASN 60  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:ASN 60  : No Flip
+
+Working on cluster #3...
+    A:ASN 66  : 2 states
+    A:ASN 70  : 2 states
+
+  Scoring exhaustively (4 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:ASN 66  : Flip
+    A:ASN 70  : No Flip
+
+Working on cluster #4...
+    A:ASN 68  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:ASN 68  : No Flip
+
+Working on cluster #5...
+    A:GLN 83  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:GLN 83  : Flip
+
+Working on cluster #6...
+    A:ASN 85  : 2 states
+    A:TYR 62 : HH  : 5 states
+
+  Scoring exhaustively (10 potential combinations)...
+
+  Cluster results:
+    A:ASN 85  : No Flip
+    A:TYR 62 : HH  : Orientation 1/4 (pKa = 12.62)
+
+Working on cluster #7...
+    A:GLN 87  : 2 states
+    A:GLU 61  : 3 states
+    A:LYS 84  : 20 states
+
+  Scoring exhaustively (120 potential combinations)...
+
+  Cluster results:
+    A:GLN 87  : No Flip
+    A:GLU 61  : Charged (pKa = 3.86)
+    A:LYS 84  : Orientation 1/4 (pKa = 11.08)
+
+Working on cluster #8...
+    A:ASN 90  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:ASN 90  : Flip
+
+Working on cluster #9...
+    A:GLN 98  : 2 states
+    A:LYS 94  : 12 states
+
+  Scoring exhaustively (24 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:GLN 98  : Flip
+    A:LYS 94  : Stagger (pKa = 10.6)
+
+Working on cluster #10...
+    A:ASN 105  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:ASN 105  : No Flip
+
+Working on cluster #11...
+    A:GLN 106  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:GLN 106  : Flip
+
+Working on cluster #12...
+    A:GLN 108  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:GLN 108  : No Flip
+
+Working on cluster #13...
+    A:GLN 120  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:GLN 120  : No Flip
+
+Working on cluster #14...
+    A:GLN 130  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:GLN 130  : No Flip
+
+Working on cluster #15...
+    A:ASN 136  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:ASN 136  : No Flip
+
+Working on cluster #16...
+    A:ASN 155  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:ASN 155  : No Flip
+
+Working on cluster #17...
+    A:GLN 160  : 2 states
+    A:GLU 349  : 3 states
+    A:LYS 343  : 12 states
+
+  Scoring exhaustively (72 potential combinations)...
+
+  Cluster results:
+    A:GLN 160  : Flip
+    A:GLU 349  : Charged (pKa = 5.48)
+    A:LYS 343  : Stagger (pKa = 9.44)
+
+Working on cluster #18...
+    A:ASN 167  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:ASN 167  : Flip
+
+Working on cluster #19...
+    A:GLN 195  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:GLN 195  : Flip
+
+Working on cluster #20...
+    A:ASN 205  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:ASN 205  : No Flip
+
+Working on cluster #21...
+    A:GLN 206  : 2 states
+    A:GLU 131  : 3 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:GLN 206  : No Flip
+    A:GLU 131  : Charged (pKa = 4.28)
+
+Working on cluster #22...
+    A:ASN 211  : 2 states
+    A:GLU 123  : 3 states
+    A:ASP 121  : 3 states
+    A:SER 222 : HG  : 14 states
+    A:TYR 213 : HH  : 6 states
+
+  Scoring exhaustively (1512 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:ASN 211  : No Flip
+    A:GLU 123  : Charged (pKa = 6.99)
+    A:ASP 121  : Charged (pKa = 4.88)
+    A:SER 222 : HG  : Orientation 6/14
+    A:TYR 213 : HH  : Orientation 2/5 (pKa = 11.1)
+
+Working on cluster #23...
+    A:GLN 231  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:GLN 231  : No Flip
+
+Working on cluster #24...
+    A:GLN 238  : 2 states
+    A:GLU 234  : 3 states
+    A:TYR 462 : HH  : 4 states
+    A:GLN 466  : 2 states
+    A:GLN 241  : 2 states
+
+  Scoring exhaustively (96 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:GLN 238  : No Flip
+    A:GLU 234  : Charged (pKa = 4.49)
+    A:TYR 462 : HH  : Orientation 2/3 (pKa = 13.55)
+    A:GLN 466  : Flip
+    A:GLN 241  : Flip
+
+Working on cluster #25...
+    A:ASN 246  : 2 states
+    A:ASN 607  : 2 states
+
+  Scoring exhaustively (4 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:ASN 246  : Flip
+    A:ASN 607  : Flip
+
+Working on cluster #26...
+    A:GLN 262  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:GLN 262  : No Flip
+
+Working on cluster #27...
+    A:ASN 265  : 2 states
+    A:GLN 618  : 2 states
+
+  Scoring exhaustively (4 potential combinations)...
+
+  Cluster results:
+    A:ASN 265  : No Flip
+    A:GLN 618  : Flip
+
+Working on cluster #28...
+    A:ASN 277  : 2 states
+    A:TYR 520 : HH  : 4 states
+    A:THR 282 : HG1 : 4 states
+    P:HID 6  : 6 states
+    A:LYS 511  : 20 states
+    A:GLN 281  : 2 states
+
+  Scoring exhaustively (7680 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:ASN 277  : No Flip
+    A:TYR 520 : HH  : Orientation 1/3 (pKa = 16.64)
+    A:THR 282 : HG1 : Stagger 2 3/4
+    P:HID 6  : Flip HIE (pKa = -2.96)
+    A:LYS 511  : Stagger (pKa = 7.07)
+    A:GLN 281  : No Flip
+
+Working on cluster #29...
+    A:ASN 285  : 2 states
+    A:GLU 376  : 3 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:ASN 285  : Flip
+    A:GLU 376  : Charged (pKa = 6.14)
+
+Working on cluster #30...
+    A:GLN 308  : 2 states
+    A:ASN 431  : 2 states
+
+  Scoring exhaustively (4 potential combinations)...
+
+  Cluster results:
+    A:GLN 308  : No Flip
+    A:ASN 431  : No Flip
+
+Working on cluster #31...
+    A:ASN 337  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:ASN 337  : Flip
+
+Working on cluster #32...
+    A:ASN 361  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:ASN 361  : No Flip
+
+Working on cluster #33...
+    A:GLN 369  : 2 states
+    A:THR 371 : HG1 : 7 states
+
+  Scoring exhaustively (14 potential combinations)...
+
+  Cluster results:
+    A:GLN 369  : Flip
+    A:THR 371 : HG1 : Orientation 1/7
+
+Working on cluster #34...
+    A:ASN 374  : 2 states
+    A:ASP 377  : 3 states
+    A:THR 372 : HG1 : 7 states
+
+  Scoring exhaustively (42 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:ASN 374  : No Flip
+    A:ASP 377  : Neutral 1 (pKa = 7.09)
+    A:THR 372 : HG1 : Orientation 4/7
+
+Working on cluster #35...
+    A:GLN 389  : 2 states
+    A:LYS 567  : 12 states
+    A:GLN 393  : 2 states
+
+  Scoring exhaustively (48 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:GLN 389  : No Flip
+    A:LYS 567  : Orientation 1/2 (pKa = 9.66)
+    A:GLN 393  : No Flip
+
+Working on cluster #36...
+    A:ASN 406  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:ASN 406  : Flip
+
+Working on cluster #37...
+    A:ASN 445  : 2 states
+    A:TYR 287 : HH  : 4 states
+
+  Scoring exhaustively (8 potential combinations)...
+
+  Cluster results:
+    A:ASN 445  : No Flip
+    A:TYR 287 : HH  : Default 1 2/3 (pKa = 14.22)
+
+Working on cluster #38...
+    A:ASN 480  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:ASN 480  : Flip
+
+Working on cluster #39...
+    A:ASN 482  : 2 states
+    A:ASP 507  : 3 states
+
+  Scoring exhaustively (6 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:ASN 482  : No Flip
+    A:ASP 507  : Charged (pKa = 4.55)
+
+Working on cluster #40...
+    A:GLN 483  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:GLN 483  : No Flip
+
+Working on cluster #41...
+    A:GLN 493  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+    No valid conformations found. Trying again with less strict requirements.
+    Still failed to find any valid conformations. Scoring again while tolerating some clashes.
+
+  Cluster results:
+    A:GLN 493  : No Flip
+
+Working on cluster #42...
+    A:GLN 503  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:GLN 503  : No Flip
+
+Working on cluster #43...
+    A:GLN 530  : 2 states
+    A:ASP 415  : 3 states
+    A:GLU 411  : 3 states
+    A:GLU 384  : 3 states
+    A:SER 526 : HG  : 8 states
+    A:TYR 394 : HH  : 6 states
+    A:HID 410  : 6 states
+    A:HID 387  : 6 states
+    A:HID 383  : 6 states
+    A:LYS 454  : 28 states
+
+  Scoring via sequential iteration and hybridization (15676416 potential combinations)...
+    Beginning sequential iteration...
+      Stage 1: Sequential iteration with hybridization
+        Best solution after Stage 1: 156.6382998542952
+      Stage 2: Diversification of existing solutions
+        Best solution after Stage 2: 156.6382998542952
+      Stage 3: Recombination of existing solutions
+        Best solution after Stage 3: 156.6382998542952
+
+  Cluster results:
+    A:GLN 530  : No Flip
+    A:ASP 415  : Charged (pKa = 4.67)
+    A:GLU 411  : Charged (pKa = 3.94)
+    A:GLU 384  : Charged (pKa = 6.64)
+    A:SER 526 : HG  : Orientation 1/8
+    A:TYR 394 : HH  : Default 1 4/5 (pKa = 17.77)
+    A:HID 410  : HIE (pKa = 1.19)
+    A:HID 387  : HID (pKa = -2.06)
+    A:HID 383  : HID (pKa = -2.42)
+    A:LYS 454  : Orientation 6/6 (pKa = 10.8)
+
+Working on cluster #44...
+    A:GLN 532  : 2 states
+    A:THR 582 : HG1 : 12 states
+    A:GLN 584  : 2 states
+
+  Scoring exhaustively (48 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:GLN 532  : Flip
+    A:THR 582 : HG1 : Stagger 3 12/12
+    A:GLN 584  : No Flip
+
+Working on cluster #45...
+    A:GLN 539  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:GLN 539  : No Flip
+
+Working on cluster #46...
+    A:GLN 554  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:GLN 554  : Flip
+
+Working on cluster #47...
+    A:GLN 560  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:GLN 560  : Flip
+
+Working on cluster #48...
+    A:GLN 579  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:GLN 579  : No Flip
+
+Working on cluster #49...
+    A:ASN 586  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:ASN 586  : Flip
+
+Working on cluster #50...
+    A:ASN 620  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:ASN 620  : No Flip
+
+Working on cluster #51...
+    A:ASN 624  : 2 states
+
+  Scoring exhaustively (2 potential combinations)...
+
+  Cluster results:
+    A:ASN 624  : No Flip
+
+Working on cluster #52...
+    A:LYS 46  : 8 states
+
+  Scoring exhaustively (8 potential combinations)...
+
+  Cluster results:
+    A:LYS 46  : Orientation 1/1 (pKa = 10.74)
+
+Working on cluster #53...
+    A:LYS 79  : 8 states
+
+  Scoring exhaustively (8 potential combinations)...
+
+  Cluster results:
+    A:LYS 79  : Orientation 1/1 (pKa = 10.48)
+
+Working on cluster #54...
+    A:LYS 101  : 12 states
+
+  Scoring exhaustively (12 potential combinations)...
+
+  Cluster results:
+    A:LYS 101  : Stagger (pKa = 10.35)
+
+Working on cluster #55...
+    A:LYS 113  : 8 states
+
+  Scoring exhaustively (8 potential combinations)...
+
+  Cluster results:
+    A:LYS 113  : Orientation 1/1 (pKa = 10.04)
+
+Working on cluster #56...
+    A:LYS 117  : 16 states
+    A:GLU 225  : 3 states
+
+  Scoring exhaustively (48 potential combinations)...
+
+  Cluster results:
+    A:LYS 117  : Stagger (pKa = 9.96)
+    A:GLU 225  : Charged (pKa = 3.91)
+
+Working on cluster #57...
+    A:LYS 118  : 8 states
+    A:GLU 403  : 3 states
+
+  Scoring exhaustively (24 potential combinations)...
+
+  Cluster results:
+    A:LYS 118  : Orientation 1/1 (pKa = 12.02)
+    A:GLU 403  : Charged (pKa = 4.48)
+
+Working on cluster #58...
+    A:LYS 137  : 8 states
+    A:ASP 141  : 3 states
+
+  Scoring exhaustively (24 potential combinations)...
+
+  Cluster results:
+    A:LYS 137  : Stagger (pKa = 11.36)
+    A:ASP 141  : Charged (pKa = 4.14)
+
+Working on cluster #59...
+    A:LYS 174  : 12 states
+
+  Scoring exhaustively (12 potential combinations)...
+
+  Cluster results:
+    A:LYS 174  : Orientation 1/2 (pKa = 10.64)
+
+Working on cluster #60...
+    A:LYS 188  : 16 states
+
+  Scoring exhaustively (16 potential combinations)...
+
+  Cluster results:
+    A:LYS 188  : Orientation 1/3 (pKa = 10.08)
+
+Working on cluster #61...
+    A:LYS 199  : 8 states
+    A:GLU 202  : 3 states
+
+  Scoring exhaustively (24 potential combinations)...
+
+  Cluster results:
+    A:LYS 199  : Stagger (pKa = 11.81)
+    A:GLU 202  : Charged (pKa = 3.66)
+
+Working on cluster #62...
+    A:LYS 307  : 8 states
+
+  Scoring exhaustively (8 potential combinations)...
+
+  Cluster results:
+    A:LYS 307  : Orientation 1/1 (pKa = 10.57)
+
+Working on cluster #63...
+    A:LYS 317  : 8 states
+
+  Scoring exhaustively (8 potential combinations)...
+
+  Cluster results:
+    A:LYS 317  : Stagger (pKa = 10.09)
+
+Working on cluster #64...
+    A:LYS 338  : 8 states
+
+  Scoring exhaustively (8 potential combinations)...
+
+  Cluster results:
+    A:LYS 338  : Orientation 1/1 (pKa = 10.58)
+
+Working on cluster #65...
+    A:LYS 363  : 16 states
+
+  Scoring exhaustively (16 potential combinations)...
+
+  Cluster results:
+    A:LYS 363  : Orientation 1/3 (pKa = 10.44)
+
+Working on cluster #66...
+    A:LYS 368  : 12 states
+    A:SER 355 : HG  : 11 states
+
+  Scoring exhaustively (132 potential combinations)...
+
+  Cluster results:
+    A:LYS 368  : Orientation 2/2 (pKa = 7.52)
+    A:SER 355 : HG  : Stagger 3 11/11
+
+Working on cluster #67...
+    A:LYS 395  : 8 states
+
+  Scoring exhaustively (8 potential combinations)...
+
+  Cluster results:
+    A:LYS 395  : Orientation 1/1 (pKa = 10.18)
+
+Working on cluster #68...
+    A:LYS 425  : 8 states
+
+  Scoring exhaustively (8 potential combinations)...
+
+  Cluster results:
+    A:LYS 425  : Orientation 1/1 (pKa = 9.88)
+
+Working on cluster #69...
+    A:LYS 449  : 16 states
+    A:PE4 1629 : HO6 : 5 states
+    A:PE4 1629 : HO1 : 8 states
+
+  Scoring exhaustively (640 potential combinations)...
+
+  Cluster results:
+    A:LYS 449  : Orientation 1/3 (pKa = 7.16)
+    A:PE4 1629 : HO6 : Orientation 3/5
+    A:PE4 1629 : HO1 : Orientation 4/8
+
+Working on cluster #70...
+    A:LYS 478  : 12 states
+
+  Scoring exhaustively (12 potential combinations)...
+
+  Cluster results:
+    A:LYS 478  : Orientation 1/2 (pKa = 10.35)
+
+Working on cluster #71...
+    A:LYS 491  : 8 states
+    A:TYR 492 : HH  : 3 states
+
+  Scoring exhaustively (24 potential combinations)...
+
+  Cluster results:
+    A:LYS 491  : Orientation 1/1 (pKa = 10.11)
+    A:TYR 492 : HH  : Orientation 1/2 (pKa = 11.7)
+
+Working on cluster #72...
+    A:LYS 549  : 8 states
+
+  Scoring exhaustively (8 potential combinations)...
+
+  Cluster results:
+    A:LYS 549  : Stagger (pKa = 10.48)
+
+Working on cluster #73...
+    A:LYS 556  : 8 states
+
+  Scoring exhaustively (8 potential combinations)...
+
+  Cluster results:
+    A:LYS 556  : Orientation 1/1 (pKa = 10.13)
+
+Working on cluster #74...
+    A:LYS 597  : 8 states
+    A:ASP 601  : 3 states
+
+  Scoring exhaustively (24 potential combinations)...
+
+  Cluster results:
+    A:LYS 597  : Orientation 1/1 (pKa = 11.22)
+    A:ASP 601  : Charged (pKa = 3.06)
+
+Working on cluster #75...
+    A:LYS 613  : 8 states
+
+  Scoring exhaustively (8 potential combinations)...
+
+  Cluster results:
+    A:LYS 613  : Orientation 1/1 (pKa = 10.6)
+
+Working on cluster #76...
+    A:HID 91  : 6 states
+    A:TYR 95 : HH  : 5 states
+    A:SER 55 : HG  : 8 states
+    A:THR 54 : HG1 : 9 states
+    A:TYR 51 : HH  : 3 states
+
+  Scoring exhaustively (6480 potential combinations)...
+
+  Cluster results:
+    A:HID 91  : HIE (pKa = 4.59)
+    A:TYR 95 : HH  : Orientation 2/4 (pKa = 9.75)
+    A:SER 55 : HG  : Orientation 1/8
+    A:THR 54 : HG1 : Orientation 1/9
+    A:TYR 51 : HH  : Default 2 2/2 (pKa = 12.45)
+
+Working on cluster #77...
+    A:HID 153  : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:HID 153  : HIP (pKa = 6.56)
+
+Working on cluster #78...
+    A:HID 248  : 6 states
+    A:TYR 244 : HH  : 4 states
+
+  Scoring exhaustively (24 potential combinations)...
+
+  Cluster results:
+    A:HID 248  : Flip HIE (pKa = 1.73)
+    A:TYR 244 : HH  : Orientation 2/3 (pKa = 14.07)
+
+Working on cluster #79...
+    A:HID 256  : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:HID 256  : HIE (pKa = 5.54)
+
+Working on cluster #80...
+    A:HID 258  : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:HID 258  : HIE (pKa = 6.18)
+
+Working on cluster #81...
+    A:HID 263  : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:HID 263  : Flip HID (pKa = 6.12)
+
+Working on cluster #82...
+    A:HID 273  : 6 states
+    A:TYR 175 : HH  : 5 states
+
+  Scoring exhaustively (30 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:HID 273  : HIE (pKa = 2.85)
+    A:TYR 175 : HH  : Default 2 4/4 (pKa = 12.51)
+
+Working on cluster #83...
+    A:HID 353  : 6 states
+    A:TYR 523 : HH  : 6 states
+    A:HID 513  : 6 states
+
+  Scoring exhaustively (216 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:HID 353  : HID (pKa = 5.6)
+    A:TYR 523 : HH  : Default 1 4/5 (pKa = 13.91)
+    A:HID 513  : HIE (pKa = -1.13)
+
+Working on cluster #84...
+    A:HID 382  : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:HID 382  : HID (pKa = 5.56)
+
+Working on cluster #85...
+    A:HID 426  : 6 states
+    A:ASP 551  : 3 states
+    A:SER 420 : HG  : 11 states
+    A:HID 534  : 6 states
+
+  Scoring exhaustively (1188 potential combinations)...
+
+  Cluster results:
+    A:HID 426  : HIP (pKa = 7.98)
+    A:ASP 551  : Charged (pKa = 3.23)
+    A:SER 420 : HG  : Stagger 1 9/11
+    A:HID 534  : HID (pKa = 3.76)
+
+Working on cluster #86...
+    A:HID 428  : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:HID 428  : Flip HIE (pKa = 6.26)
+
+Working on cluster #87...
+    A:HID 442  : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:HID 442  : HIE (pKa = 6.29)
+
+Working on cluster #88...
+    A:HID 543  : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:HID 543  : Flip HID (pKa = 6.03)
+
+Working on cluster #89...
+    A:HID 548  : 6 states
+    A:ASP 443  : 3 states
+
+  Scoring exhaustively (18 potential combinations)...
+
+  Cluster results:
+    A:HID 548  : HIE (pKa = 5.69)
+    A:ASP 443  : Charged (pKa = 3.54)
+
+Working on cluster #90...
+    A:HID 610  : 6 states
+    A:GLU 606  : 3 states
+
+  Scoring exhaustively (18 potential combinations)...
+
+  Cluster results:
+    A:HID 610  : HID (pKa = 6.56)
+    A:GLU 606  : Charged (pKa = 5.04)
+
+Working on cluster #91...
+    A:SER 45 : HG  : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:SER 45 : HG  : Stagger 3 5/5
+
+Working on cluster #92...
+    A:TYR 69 : HH  : 4 states
+    A:THR 144 : HG1 : 9 states
+
+  Scoring exhaustively (36 potential combinations)...
+
+  Cluster results:
+    A:TYR 69 : HH  : Orientation 1/3 (pKa = 13.99)
+    A:THR 144 : HG1 : Orientation 2/9
+
+Working on cluster #93...
+    A:THR 71 : HG1 : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:THR 71 : HG1 : Stagger 1 3/5
+
+Working on cluster #94...
+    A:THR 74 : HG1 : 10 states
+    A:GLU 76  : 3 states
+    A:NAG 1630 : HO6 : 5 states
+    A:THR 77 : HG1 : 9 states
+
+  Scoring exhaustively (1350 potential combinations)...
+
+  Cluster results:
+    A:THR 74 : HG1 : Orientation 5/10
+    A:GLU 76  : Charged (pKa = 4.21)
+    A:NAG 1630 : HO6 : Orientation 1/5
+    A:THR 77 : HG1 : Stagger 2 8/9
+
+Working on cluster #95...
+    A:THR 75 : HG1 : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:THR 75 : HG1 : Stagger 2 4/5
+
+Working on cluster #96...
+    A:SER 78 : HG  : 8 states
+
+  Scoring exhaustively (8 potential combinations)...
+
+  Cluster results:
+    A:SER 78 : HG  : Stagger 1 6/8
+
+Working on cluster #97...
+    A:THR 92 : HG1 : 7 states
+
+  Scoring exhaustively (7 potential combinations)...
+
+  Cluster results:
+    A:THR 92 : HG1 : Orientation 1/7
+
+Working on cluster #98...
+    A:THR 97 : HG1 : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:THR 97 : HG1 : Orientation 1/5
+
+Working on cluster #99...
+    A:THR 110 : HG1 : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:THR 110 : HG1 : Stagger 2 4/5
+
+Working on cluster #100...
+    A:THR 111 : HG1 : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:THR 111 : HG1 : Stagger 2 4/5
+
+Working on cluster #101...
+    A:TYR 135 : HH  : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:TYR 135 : HH  : Orientation 1/4 (pKa = 13.73)
+
+Working on cluster #102...
+    A:THR 145 : HG1 : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:THR 145 : HG1 : Orientation 1/5
+
+Working on cluster #103...
+    A:TYR 146 : HH  : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:TYR 146 : HH  : Orientation 2/4 (pKa = 17.64)
+
+Working on cluster #104...
+    A:SER 147 : HG  : 8 states
+    A:GLU 143  : 3 states
+    A:SER 516 : HG  : 7 states
+
+  Scoring exhaustively (168 potential combinations)...
+
+  Cluster results:
+    A:SER 147 : HG  : Orientation 1/8
+    A:GLU 143  : Charged (pKa = 5.93)
+    A:SER 516 : HG  : Orientation 2/7
+
+Working on cluster #105...
+    A:THR 150 : HG1 : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:THR 150 : HG1 : Orientation 3/5
+
+Working on cluster #106...
+    A:SER 157 : HG  : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:SER 157 : HG  : Stagger 2 4/5
+
+Working on cluster #107...
+    A:THR 166 : HG1 : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:THR 166 : HG1 : Orientation 1/6
+
+Working on cluster #108...
+    A:THR 171 : HG1 : 7 states
+
+  Scoring exhaustively (7 potential combinations)...
+
+  Cluster results:
+    A:THR 171 : HG1 : Orientation 1/7
+
+Working on cluster #109...
+    A:SER 172 : HG  : 9 states
+
+  Scoring exhaustively (9 potential combinations)...
+
+  Cluster results:
+    A:SER 172 : HG  : Stagger 2 8/9
+
+Working on cluster #110...
+    A:TYR 197 : HH  : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:TYR 197 : HH  : Orientation 2/4 (pKa = 14.7)
+
+Working on cluster #111...
+    A:TYR 200 : HH  : 4 states
+    A:SER 517 : HG  : 6 states
+
+  Scoring exhaustively (24 potential combinations)...
+
+  Cluster results:
+    A:TYR 200 : HH  : Default 1 2/3 (pKa = 11.94)
+    A:SER 517 : HG  : Stagger 3 6/6
+
+Working on cluster #112...
+    A:SER 219 : HG  : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:SER 219 : HG  : Orientation 1/5
+
+Working on cluster #113...
+    A:TYR 224 : HH  : 4 states
+
+  Scoring exhaustively (4 potential combinations)...
+
+  Cluster results:
+    A:TYR 224 : HH  : Orientation 1/3 (pKa = 15.99)
+
+Working on cluster #114...
+    A:THR 226 : HG1 : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+    No valid conformations found. Trying again with less strict requirements.
+
+  Cluster results:
+    A:THR 226 : HG1 : Orientation 1/6
+
+Working on cluster #115...
+    A:SER 228 : HG  : 12 states
+    A:ASP 232  : 3 states
+
+  Scoring exhaustively (36 potential combinations)...
+
+  Cluster results:
+    A:SER 228 : HG  : Orientation 1/12
+    A:ASP 232  : Charged (pKa = 4.1)
+
+Working on cluster #116...
+    A:TYR 250 : HH  : 4 states
+
+  Scoring exhaustively (4 potential combinations)...
+
+  Cluster results:
+    A:TYR 250 : HH  : Default 2 3/3 (pKa = 12.71)
+
+Working on cluster #117...
+    A:TYR 259 : HH  : 4 states
+
+  Scoring exhaustively (4 potential combinations)...
+
+  Cluster results:
+    A:TYR 259 : HH  : Default 1 2/3 (pKa = 11.94)
+
+Working on cluster #118...
+    A:SER 284 : HG  : 7 states
+
+  Scoring exhaustively (7 potential combinations)...
+
+  Cluster results:
+    A:SER 284 : HG  : Orientation 1/7
+
+Working on cluster #119...
+    A:SER 295 : HG  : 9 states
+    A:GLU 441  : 3 states
+
+  Scoring exhaustively (27 potential combinations)...
+
+  Cluster results:
+    A:SER 295 : HG  : Orientation 2/9
+    A:GLU 441  : Charged (pKa = 4.41)
+
+Working on cluster #120...
+    A:SER 298 : HG  : 8 states
+
+  Scoring exhaustively (8 potential combinations)...
+
+  Cluster results:
+    A:SER 298 : HG  : Orientation 2/8
+
+Working on cluster #121...
+    A:THR 301 : HG1 : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:THR 301 : HG1 : Stagger 3 6/6
+
+Working on cluster #122...
+    A:THR 302 : HG1 : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:THR 302 : HG1 : Stagger 2 4/5
+
+Working on cluster #123...
+    A:THR 311 : HG1 : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:THR 311 : HG1 : Stagger 2 5/6
+
+Working on cluster #124...
+    A:THR 324 : HG1 : 9 states
+
+  Scoring exhaustively (9 potential combinations)...
+
+  Cluster results:
+    A:THR 324 : HG1 : Orientation 1/9
+
+Working on cluster #125...
+    A:SER 325 : HG  : 8 states
+
+  Scoring exhaustively (8 potential combinations)...
+
+  Cluster results:
+    A:SER 325 : HG  : Orientation 1/8
+
+Working on cluster #126...
+    A:SER 339 : HG  : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:SER 339 : HG  : Orientation 1/6
+
+Working on cluster #127...
+    A:THR 345 : HG1 : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:THR 345 : HG1 : Orientation 1/6
+
+Working on cluster #128...
+    A:TYR 360 : HH  : 4 states
+
+  Scoring exhaustively (4 potential combinations)...
+
+  Cluster results:
+    A:TYR 360 : HH  : Orientation 1/3 (pKa = 14.86)
+
+Working on cluster #129...
+    A:TYR 390 : HH  : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:TYR 390 : HH  : Orientation 3/4 (pKa = 12.68)
+
+Working on cluster #130...
+    A:SER 422 : HG  : 9 states
+
+  Scoring exhaustively (9 potential combinations)...
+
+  Cluster results:
+    A:SER 422 : HG  : Orientation 1/9
+
+Working on cluster #131...
+    A:THR 423 : HG1 : 7 states
+
+  Scoring exhaustively (7 potential combinations)...
+
+  Cluster results:
+    A:THR 423 : HG1 : Orientation 1/7
+
+Working on cluster #132...
+    A:SER 429 : HG  : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:SER 429 : HG  : Stagger 3 6/6
+
+Working on cluster #133...
+    A:SER 434 : HG  : 7 states
+
+  Scoring exhaustively (7 potential combinations)...
+
+  Cluster results:
+    A:SER 434 : HG  : Stagger 2 6/7
+
+Working on cluster #134...
+    A:SER 439 : HG  : 4 states
+
+  Scoring exhaustively (4 potential combinations)...
+
+  Cluster results:
+    A:SER 439 : HG  : Stagger 3 4/4
+
+Working on cluster #135...
+    A:SER 461 : HG  : 8 states
+
+  Scoring exhaustively (8 potential combinations)...
+
+  Cluster results:
+    A:SER 461 : HG  : Stagger 3 8/8
+
+Working on cluster #136...
+    A:SER 475 : HG  : 8 states
+    A:ASP 473  : 3 states
+
+  Scoring exhaustively (24 potential combinations)...
+
+  Cluster results:
+    A:SER 475 : HG  : Orientation 1/8
+    A:ASP 473  : Charged (pKa = 3.35)
+
+Working on cluster #137...
+    A:THR 477 : HG1 : 7 states
+    A:GLU 479  : 3 states
+
+  Scoring exhaustively (21 potential combinations)...
+
+  Cluster results:
+    A:THR 477 : HG1 : Orientation 4/7
+    A:GLU 479  : Charged (pKa = 4.63)
+
+Working on cluster #138...
+    A:TYR 481 : HH  : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:TYR 481 : HH  : Default 2 4/4 (pKa = 12.7)
+
+Working on cluster #139...
+    A:SER 487 : HG  : 7 states
+    A:GLU 484  : 3 states
+
+  Scoring exhaustively (21 potential combinations)...
+
+  Cluster results:
+    A:SER 487 : HG  : Orientation 1/7
+    A:GLU 484  : Charged (pKa = 4.42)
+
+Working on cluster #140...
+    A:CYS 496 : HG  : 7 states
+
+  Scoring exhaustively (7 potential combinations)...
+
+  Cluster results:
+    A:CYS 496 : HG  : Stagger 3 6/6 (pKa = 12.69)
+
+Working on cluster #141...
+    A:THR 502 : HG1 : 4 states
+    A:ASP 505  : 3 states
+
+  Scoring exhaustively (12 potential combinations)...
+
+  Cluster results:
+    A:THR 502 : HG1 : Stagger 2 3/4
+    A:ASP 505  : Charged (pKa = 3.31)
+
+Working on cluster #142...
+    A:THR 544 : HG1 : 4 states
+
+  Scoring exhaustively (4 potential combinations)...
+
+  Cluster results:
+    A:THR 544 : HG1 : Stagger 1 2/4
+
+Working on cluster #143...
+    A:TYR 553 : HH  : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:TYR 553 : HH  : Orientation 1/4 (pKa = 10.71)
+
+Working on cluster #144...
+    A:SER 555 : HG  : 6 states
+    A:GLU 557  : 3 states
+
+  Scoring exhaustively (18 potential combinations)...
+
+  Cluster results:
+    A:SER 555 : HG  : Stagger 1 4/6
+    A:GLU 557  : Charged (pKa = 3.99)
+
+Working on cluster #145...
+    A:THR 564 : HG1 : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:THR 564 : HG1 : Stagger 3 5/5
+
+Working on cluster #146...
+    A:SER 571 : HG  : 8 states
+
+  Scoring exhaustively (8 potential combinations)...
+
+  Cluster results:
+    A:SER 571 : HG  : Orientation 1/8
+
+Working on cluster #147...
+    A:SER 588 : HG  : 10 states
+    A:SER 590 : HG  : 7 states
+
+  Scoring exhaustively (70 potential combinations)...
+
+  Cluster results:
+    A:SER 588 : HG  : Orientation 6/10
+    A:SER 590 : HG  : Orientation 2/7
+
+Working on cluster #148...
+    A:SER 594 : HG  : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    A:SER 594 : HG  : Stagger 3 5/5
+
+Working on cluster #149...
+    A:TYR 595 : HH  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:TYR 595 : HH  : Orientation 1/2 (pKa = 13.82)
+
+Working on cluster #150...
+    A:THR 605 : HG1 : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:THR 605 : HG1 : Orientation 1/6
+
+Working on cluster #151...
+    A:TYR 619 : HH  : 4 states
+
+  Scoring exhaustively (4 potential combinations)...
+
+  Cluster results:
+    A:TYR 619 : HH  : Orientation 1/3 (pKa = 10.1)
+
+Working on cluster #152...
+    A:THR 622 : HG1 : 7 states
+
+  Scoring exhaustively (7 potential combinations)...
+
+  Cluster results:
+    A:THR 622 : HG1 : Default 5/7
+
+Working on cluster #153...
+    A:SER 625 : HG  : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:SER 625 : HG  : Orientation 1/6
+
+Working on cluster #154...
+    P:TYR 4 : HH  : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    P:TYR 4 : HH  : Orientation 1/4 (pKa = 13.09)
+
+Working on cluster #155...
+    B:NAG 1 : HO3 : 6 states
+    B:NAG 2 : HO6 : 6 states
+
+  Scoring exhaustively (36 potential combinations)...
+
+  Cluster results:
+    B:NAG 1 : HO3 : Orientation 1/6
+    B:NAG 2 : HO6 : Stagger 2 5/6
+
+Working on cluster #156...
+    B:NAG 1 : HO6 : 5 states
+
+  Scoring exhaustively (5 potential combinations)...
+
+  Cluster results:
+    B:NAG 1 : HO6 : Orientation 1/5
+
+Working on cluster #157...
+    B:NAG 2 : HO3 : 6 states
+    B:BMA 3 : HO6 : 3 states
+    B:BMA 3 : HO4 : 5 states
+    B:BMA 3 : HO3 : 6 states
+    B:BMA 3 : HO2 : 4 states
+
+  Scoring exhaustively (2160 potential combinations)...
+
+  Cluster results:
+    B:NAG 2 : HO3 : Orientation 1/6
+    B:BMA 3 : HO6 : Stagger 3 3/3
+    B:BMA 3 : HO4 : Stagger 1 3/5
+    B:BMA 3 : HO3 : Orientation 3/6
+    B:BMA 3 : HO2 : Stagger 3 4/4
+
+Working on cluster #158...
+    A:NAG 1630 : HO3 : 6 states
+    A:NAG 1630 : HO4 : 6 states
+
+  Scoring exhaustively (36 potential combinations)...
+
+  Cluster results:
+    A:NAG 1630 : HO3 : Stagger 2 5/6
+    A:NAG 1630 : HO4 : Stagger 2 5/6
+
+Working on cluster #159...
+    A:ASP 40  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:ASP 40  : Charged (pKa = 8.03)
+
+Working on cluster #160...
+    A:GLU 41  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 41  : Charged (pKa = 4.32)
+
+Working on cluster #161...
+    A:GLU 43  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 43  : Charged (pKa = 4.35)
+
+Working on cluster #162...
+    A:GLU 49  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 49  : Charged (pKa = 4.57)
+
+Working on cluster #163...
+    A:GLU 50  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 50  : Charged (pKa = 4.39)
+
+Working on cluster #164...
+    A:GLU 64  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 64  : Charged (pKa = 4.9)
+
+Working on cluster #165...
+    A:ASP 103  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:ASP 103  : Charged (pKa = 3.82)
+
+Working on cluster #166...
+    A:GLU 133  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 133  : Charged (pKa = 4.78)
+
+Working on cluster #167...
+    A:GLU 134  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 134  : Charged (pKa = 4.83)
+
+Working on cluster #168...
+    A:GLU 162  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 162  : Charged (pKa = 8.14)
+
+Working on cluster #169...
+    A:ASP 164  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:ASP 164  : Charged (pKa = 3.75)
+
+Working on cluster #170...
+    A:GLU 176  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 176  : Charged (pKa = 4.83)
+
+Working on cluster #171...
+    A:ASP 177  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:ASP 177  : Charged (pKa = 3.87)
+
+Working on cluster #172...
+    A:GLU 183  : 3 states
+    A:ASP 187  : 3 states
+
+  Scoring exhaustively (9 potential combinations)...
+
+  Cluster results:
+    A:GLU 183  : Charged (pKa = 3.96)
+    A:ASP 187  : Charged (pKa = 6.75)
+
+Working on cluster #173...
+    A:ASP 215  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:ASP 215  : Charged (pKa = 4.54)
+
+Working on cluster #174...
+    A:ASP 218  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:ASP 218  : Charged (pKa = 3.62)
+
+Working on cluster #175...
+    A:GLU 230  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 230  : Charged (pKa = 4.94)
+
+Working on cluster #176...
+    A:GLU 239  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 239  : Charged (pKa = 5.13)
+
+Working on cluster #177...
+    A:GLU 267  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 267  : Charged (pKa = 4.54)
+
+Working on cluster #178...
+    A:ASP 288  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:ASP 288  : Charged (pKa = 4.24)
+
+Working on cluster #179...
+    A:ASP 300  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:ASP 300  : Charged (pKa = 3.7)
+
+Working on cluster #180...
+    A:GLU 303  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 303  : Charged (pKa = 4.96)
+
+Working on cluster #181...
+    A:GLU 318  : 3 states
+    A:ASP 321  : 3 states
+
+  Scoring exhaustively (9 potential combinations)...
+
+  Cluster results:
+    A:GLU 318  : Charged (pKa = 3.98)
+    A:ASP 321  : Charged (pKa = 4.74)
+
+Working on cluster #182...
+    A:ASP 320  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:ASP 320  : Charged (pKa = 5.47)
+
+Working on cluster #183...
+    A:GLU 334  : 3 states
+    A:ASP 364  : 3 states
+
+  Scoring exhaustively (9 potential combinations)...
+
+  Cluster results:
+    A:GLU 334  : Charged (pKa = 5.32)
+    A:ASP 364  : Charged (pKa = 3.75)
+
+Working on cluster #184...
+    A:GLU 342  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 342  : Charged (pKa = 4.9)
+
+Working on cluster #185...
+    A:ASP 346  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:ASP 346  : Charged (pKa = 3.36)
+
+Working on cluster #186...
+    A:ASP 358  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:ASP 358  : Charged (pKa = 5.26)
+
+Working on cluster #187...
+    A:ASP 396  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:ASP 396  : Charged (pKa = 3.66)
+
+Working on cluster #188...
+    A:ASP 440  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:ASP 440  : Charged (pKa = 4.11)
+
+Working on cluster #189...
+    A:ASP 453  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:ASP 453  : Charged (pKa = 6.07)
+
+Working on cluster #190...
+    A:ASP 465  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:ASP 465  : Charged (pKa = 4.96)
+
+Working on cluster #191...
+    A:GLU 535  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 535  : Charged (pKa = 5.54)
+
+Working on cluster #192...
+    A:GLU 576  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 576  : Charged (pKa = 4.87)
+
+Working on cluster #193...
+    A:GLU 608  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 608  : Charged (pKa = 4.63)
+
+Working on cluster #194...
+    A:GLU 612  : 3 states
+
+  Scoring exhaustively (3 potential combinations)...
+
+  Cluster results:
+    A:GLU 612  : Charged (pKa = 4.48)
+
+
+Recalculating pKas to identify changes in protonation penalties...
+  Running PropKa to get pKas
+    Updating protonation penalties for A:ASP 377 : pKa 6.72
+    Updating protonation penalties for A:HID 263 : pKa 6.75
+    Updating protonation penalties for A:HID 428 : pKa 6.70
+    The following clusters have new protonation state penalties, and will be re-run:
+        34,81,86
+
+Working on cluster #34...
+    A:ASN 374  : 2 states
+    A:ASP 377  : 3 states
+    A:THR 372 : HG1 : 7 states
+
+  Scoring exhaustively (42 potential combinations)...
+
+  Cluster results:
+    A:ASN 374  : No Flip
+    A:ASP 377  : Charged (pKa = 6.72)
+    A:THR 372 : HG1 : Orientation 4/7
+
+Working on cluster #81...
+    A:HID 263  : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:HID 263  : Flip HID (pKa = 6.75)
+
+Working on cluster #86...
+    A:HID 428  : 6 states
+
+  Scoring exhaustively (6 potential combinations)...
+
+  Cluster results:
+    A:HID 428  : Flip HID (pKa = 6.7)
+
+Total score for structure: -61.79484008221372
+
+Final pKas:
+  A:LYS 46  : 10.74
+  A:LYS 79  : 10.48
+  A:LYS 84  : 11.08
+  A:LYS 94  : 10.60
+  A:LYS 101  : 10.35
+  A:LYS 113  : 10.04
+  A:LYS 117  : 9.96
+  A:LYS 118  : 12.02
+  A:LYS 137  : 11.36
+  A:LYS 174  : 10.64
+  A:LYS 188  : 10.08
+  A:LYS 199  : 11.81
+  A:LYS 307  : 10.57
+  A:LYS 317  : 10.09
+  A:LYS 338  : 10.58
+  A:LYS 343  : 9.43
+  A:LYS 363  : 10.44
+  A:LYS 368  : 7.52
+  A:LYS 395  : 10.18
+  A:LYS 425  : 9.88
+  A:LYS 449  : 7.16
+  A:LYS 454  : 10.80
+  A:LYS 478  : 10.35
+  A:LYS 491  : 10.11
+  A:LYS 511  : 7.07
+  A:LYS 549  : 10.48
+  A:LYS 556  : 10.13
+  A:LYS 567  : 9.66
+  A:LYS 597  : 11.22
+  A:LYS 613  : 10.60
+  A:HID 91  : 4.59
+  A:HID 153  : 6.56
+  A:HID 248  : 2.46
+  A:HID 256  : 5.54
+  A:HID 258  : 6.18
+  A:HID 263  : 6.75
+  A:HID 273  : 2.85
+  A:HID 353  : 5.60
+  A:HID 382  : 5.56
+  A:HID 383  : -2.41
+  A:HID 387  : -2.06
+  A:HID 410  : 1.19
+  A:HID 426  : 7.98
+  A:HID 428  : 6.70
+  A:HID 442  : 6.29
+  A:HID 513  : -1.13
+  A:HID 534  : 3.76
+  A:HID 543  : 6.03
+  A:HID 548  : 5.69
+  A:HID 610  : 6.56
+  P:HID 6  : -2.96
+  A:TYR 51 : HH  : 12.45
+  A:TYR 62 : HH  : 12.62
+  A:TYR 69 : HH  : 13.99
+  A:TYR 95 : HH  : 9.75
+  A:TYR 135 : HH  : 13.73
+  A:TYR 146 : HH  : 17.64
+  A:TYR 175 : HH  : 12.52
+  A:TYR 197 : HH  : 14.70
+  A:TYR 200 : HH  : 11.94
+  A:TYR 213 : HH  : 11.10
+  A:TYR 224 : HH  : 15.99
+  A:TYR 244 : HH  : 14.14
+  A:TYR 250 : HH  : 12.71
+  A:TYR 259 : HH  : 11.94
+  A:TYR 287 : HH  : 14.22
+  A:TYR 360 : HH  : 14.86
+  A:TYR 390 : HH  : 12.68
+  A:TYR 394 : HH  : 17.77
+  A:TYR 462 : HH  : 13.55
+  A:TYR 481 : HH  : 12.70
+  A:TYR 492 : HH  : 11.70
+  A:CYS 496 : HG  : 12.69
+  A:TYR 520 : HH  : 16.64
+  A:TYR 523 : HH  : 13.90
+  A:TYR 553 : HH  : 10.71
+  A:TYR 595 : HH  : 13.82
+  A:TYR 619 : HH  : 10.10
+  P:TYR 4 : HH  : 13.09
+  A:ASP 40  : 8.03
+  A:GLU 41  : 4.32
+  A:GLU 43  : 4.35
+  A:GLU 49  : 4.57
+  A:GLU 50  : 4.39
+  A:ASP 52  : 5.63
+  A:GLU 61  : 3.86
+  A:GLU 64  : 4.90
+  A:GLU 76  : 4.21
+  A:ASP 103  : 3.82
+  A:ASP 121  : 4.88
+  A:GLU 123  : 6.99
+  A:GLU 131  : 4.28
+  A:GLU 133  : 4.78
+  A:GLU 134  : 4.83
+  A:ASP 141  : 4.14
+  A:GLU 143  : 5.93
+  A:GLU 162  : 8.14
+  A:ASP 164  : 3.75
+  A:GLU 176  : 4.83
+  A:ASP 177  : 3.87
+  A:GLU 183  : 3.96
+  A:ASP 187  : 6.75
+  A:GLU 202  : 3.66
+  A:ASP 215  : 4.54
+  A:ASP 218  : 3.62
+  A:GLU 225  : 3.91
+  A:GLU 230  : 4.94
+  A:ASP 232  : 4.10
+  A:GLU 234  : 4.49
+  A:GLU 239  : 5.13
+  A:GLU 267  : 4.54
+  A:ASP 288  : 4.24
+  A:ASP 300  : 3.70
+  A:GLU 303  : 4.96
+  A:GLU 318  : 3.98
+  A:ASP 320  : 5.47
+  A:ASP 321  : 4.74
+  A:GLU 334  : 5.32
+  A:GLU 342  : 4.90
+  A:ASP 346  : 3.36
+  A:GLU 349  : 5.48
+  A:ASP 358  : 5.26
+  A:ASP 364  : 3.75
+  A:GLU 376  : 6.77
+  A:ASP 377  : 6.72
+  A:GLU 384  : 6.64
+  A:ASP 396  : 3.66
+  A:GLU 403  : 4.48
+  A:GLU 411  : 3.94
+  A:ASP 415  : 4.67
+  A:ASP 440  : 4.11
+  A:GLU 441  : 4.41
+  A:ASP 443  : 3.54
+  A:ASP 453  : 6.07
+  A:ASP 465  : 4.96
+  A:ASP 473  : 3.35
+  A:GLU 479  : 4.64
+  A:GLU 484  : 4.42
+  A:ASP 505  : 3.31
+  A:ASP 507  : 4.55
+  A:GLU 535  : 5.54
+  A:ASP 551  : 3.23
+  A:GLU 557  : 3.99
+  A:GLU 576  : 4.87
+  A:ASP 601  : 3.06
+  A:GLU 606  : 5.04
+  A:GLU 608  : 4.63
+  A:GLU 612  : 4.48
+Structure extracted from file: 4aph_converted-protassign.mae
+Output structure will be written to: 4aph_converted-protassign-out.mae
+
+Complete. Output file: 4aph_converted-protassign-out.mae
